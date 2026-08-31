@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Used Car Price Predictor</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background:
+                radial-gradient(circle at top left, #e0e7ff, transparent 35%),
+                radial-gradient(circle at bottom right, #dbeafe, transparent 35%),
+                #f8fafc;
+            min-height: 100vh;
+            color: #0f172a;
+        }
+
+        .page {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 50px 24px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 14px;
+            border-radius: 999px;
+            background: #e0e7ff;
+            color: #4338ca;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            margin-bottom: 18px;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            line-height: 1.1;
+            font-weight: 800;
+            margin-bottom: 14px;
+        }
+
+        .hero h1 span {
+            color: #4f46e5;
+        }
+
+        .hero p {
+            color: #475569;
+            font-size: 17px;
+            max-width: 650px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .main-card {
+            background: rgba(255, 255, 255, 0.95);
+            border: 1px solid #e2e8f0;
+            border-radius: 26px;
+            box-shadow: 0 25px 70px rgba(15, 23, 42, 0.10);
+            padding: 38px;
+        }
+
+        .section {
+            margin-bottom: 36px;
+        }
+
+        .section:last-of-type {
+            margin-bottom: 0;
+        }
+
+        .section-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .section-number {
+            width: 36px;
+            height: 36px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #eef2ff;
+            color: #4f46e5;
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .section-header h2 {
+            font-size: 20px;
+            font-weight: 750;
+        }
+
+        .section-header p {
+            font-size: 14px;
+            color: #334155;
+            font-weight: 500;
+            margin-top: 4px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .form-group label {
+            font-size: 13px;
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 14px 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            background: #ffffff;
+            color: #0f172a;
+            font-size: 15px;
+            outline: none;
+            transition: all 0.2s ease;
+        }
+
+        .form-group input::placeholder {
+            color: #64748b;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            border-color: #6366f1;
+            box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.10);
+        }
+
+        /* CAR SEARCH */
+
+        .car-search-wrapper {
+            position: relative;
+        }
+
+        .car-suggestions {
+            position: absolute;
+            top: calc(100% + 6px);
+            left: 0;
+            right: 0;
+            background: white;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            box-shadow: 0 15px 30px rgba(15, 23, 42, 0.12);
+            max-height: 260px;
+            overflow-y: auto;
+            z-index: 1000;
+            display: none;
+        }
+
+        .car-suggestion {
+            padding: 11px 14px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #1e293b;
+        }
+
+        .car-suggestion:hover {
+            background: #eef2ff;
+        }
+
+        .helper-text {
+            margin-top: 7px;
+            font-size: 12px;
+            color: #64748b;
+        }
+
+        .button-area {
+            margin-top: 35px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .predict-btn {
+            border: none;
+            border-radius: 14px;
+            padding: 16px 34px;
+            background: #4f46e5;
+            color: white;
+            font-size: 16px;
+            font-weight: 800;
+            cursor: pointer;
+            box-shadow: 0 12px 25px rgba(79, 70, 229, 0.25);
+            transition: all 0.2s ease;
+        }
+
+        .predict-btn:hover {
+            background: #4338ca;
+            transform: translateY(-2px);
+        }
+
+        .result-card {
+            margin-top: 35px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #eef2ff, #eff6ff);
+            border: 1px solid #c7d2fe;
+        }
+
+        .result-label {
+            font-size: 13px;
+            font-weight: 800;
+            letter-spacing: 1px;
+            color: #6366f1;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .result-price {
+            font-size: 42px;
+            font-weight: 850;
+            color: #111827;
+            margin-bottom: 8px;
+        }
+
+        .result-note {
+            color: #475569;
+            font-size: 14px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 28px;
+            color: #64748b;
+            font-size: 13px;
+        }
+
+        @media (max-width: 800px) {
+            .page {
+                padding: 30px 16px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .main-card {
+                padding: 24px;
+            }
+
+            .form-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .result-price {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="page">
+
+    <div class="hero">
+        <div class="badge">MACHINE LEARNING POWERED</div>
+
+        <h1>
+            Used Car <span>Price Predictor</span>
+        </h1>
+
+        <p>
+            Enter your vehicle details and get an estimated resale price
+            powered by a trained machine learning model.
+        </p>
+    </div>
+
+
+    <div class="main-card">
+
+        <form method="POST">
+
+            <!-- VEHICLE INFORMATION -->
+
+            <div class="section">
+
+                <div class="section-header">
+                    <div class="section-number">01</div>
+
+                    <div>
+                        <h2>Vehicle Information</h2>
+                        <p>Search and select your exact car model</p>
+                    </div>
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group car-search-wrapper">
+
+                        <label for="name">
+                            Car Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Search your car model..."
+                            autocomplete="off"
+                            required
+                        >
+
+                        <div
+                            id="carSuggestions"
+                            class="car-suggestions"
+                        ></div>
+
+                        <div class="helper-text">
+                            Start typing to find your car
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="location">
+                            Location
+                        </label>
+
+                        <select id="location" name="location">
+
+                            <option>Mumbai</option>
+                            <option>Hyderabad</option>
+                            <option>Kochi</option>
+                            <option>Coimbatore</option>
+                            <option>Pune</option>
+                            <option>Delhi</option>
+                            <option>Kolkata</option>
+                            <option>Chennai</option>
+                            <option>Jaipur</option>
+                            <option>Bangalore</option>
+                            <option>Ahmedabad</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PERFORMANCE -->
+
+            <div class="section">
+
+                <div class="section-header">
+
+                    <div class="section-number">
+                        02
+                    </div>
+
+                    <div>
+                        <h2>Performance</h2>
+                        <p>Engine and vehicle specifications</p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="mileage">
+                            Mileage
+                        </label>
+
+                        <input
+                            type="number"
+                            id="mileage"
+                            name="mileage"
+                            min="1"
+                            max="100"
+                            step="0.01"
+                            value="18"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="engine">
+                            Engine (CC)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="engine"
+                            name="engine"
+                            min="500"
+                            max="10000"
+                            step="1"
+                            value="1500"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="power">
+                            Power (bhp)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="power"
+                            name="power"
+                            min="20"
+                            max="2000"
+                            step="0.01"
+                            value="100"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="seats">
+                            Seats
+                        </label>
+
+                        <input
+                            type="number"
+                            id="seats"
+                            name="seats"
+                            min="2"
+                            max="20"
+                            step="1"
+                            value="5"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- USAGE AND OWNERSHIP -->
+
+            <div class="section">
+
+                <div class="section-header">
+
+                    <div class="section-number">
+                        03
+                    </div>
+
+                    <div>
+                        <h2>Usage & Ownership</h2>
+                        <p>Usage history and ownership information</p>
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+
+                        <label for="kilometers_driven">
+                            Kilometers Driven
+                        </label>
+
+                        <input
+                            type="number"
+                            id="kilometers_driven"
+                            name="kilometers_driven"
+                            min="0"
+                            max="1000000"
+                            step="1000"
+                            value="50000"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="car_age">
+                            Car Age (Years)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="car_age"
+                            name="car_age"
+                            min="0"
+                            max="50"
+                            step="1"
+                            value="5"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="fuel_type">
+                            Fuel Type
+                        </label>
+
+                        <select
+                            id="fuel_type"
+                            name="fuel_type"
+                        >
+
+                            <option>Diesel</option>
+                            <option>Petrol</option>
+                            <option>Electric</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="transmission">
+                            Transmission
+                        </label>
+
+                        <select
+                            id="transmission"
+                            name="transmission"
+                        >
+
+                            <option>Manual</option>
+                            <option>Automatic</option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="owner_type">
+                            Owner Type
+                        </label>
+
+                        <select
+                            id="owner_type"
+                            name="owner_type"
+                        >
+
+                            <option>First</option>
+                            <option>Second</option>
+                            <option>Third</option>
+                            <option>Fourth &amp; Above</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="button-area">
+
+                <button
+                    type="submit"
+                    class="predict-btn"
+                >
+                    Predict Market Price →
+                </button>
+
+            </div>
+
+        </form>
+
+
+        {% if predicted_price is not none %}
+
+        <div class="result-card">
+
+            <div class="result-label">
+                Estimated Market Price
+            </div>
+
+            <div class="result-price">
+                ₹{{ "%.2f"|format(predicted_price) }} Lakhs
+            </div>
+
+            <div class="result-note">
+                Prediction generated by the trained machine learning model.
+            </div>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+
+    <div class="footer">
+        Used Car Price Prediction · Machine Learning Project
+    </div>
+
+</div>
+
+
+<script>
+
+    const carNames = {{ car_names | tojson }};
+
+    const nameInput = document.getElementById("name");
+    const suggestionsBox = document.getElementById("carSuggestions");
+
+
+    nameInput.addEventListener("input", function () {
+
+        const searchText = this.value
+            .trim()
+            .toLowerCase();
+
+        suggestionsBox.innerHTML = "";
+
+        if (searchText.length === 0) {
+
+            suggestionsBox.style.display = "none";
+
+            return;
+        }
+
+
+        const matches = carNames
+            .filter(function (car) {
+                return car.toLowerCase().includes(searchText);
+            })
+            .slice(0, 10);
+
+
+        if (matches.length === 0) {
+
+            suggestionsBox.style.display = "none";
+
+            return;
+        }
+
+
+        matches.forEach(function (car) {
+
+            const item = document.createElement("div");
+
+            item.className = "car-suggestion";
+
+            item.textContent = car;
+
+
+            item.addEventListener("click", function () {
+
+                nameInput.value = car;
+
+                suggestionsBox.style.display = "none";
+
+            });
+
+
+            suggestionsBox.appendChild(item);
+
+        });
+
+
+        suggestionsBox.style.display = "block";
+
+    });
+
+
+    document.addEventListener("click", function (event) {
+
+        if (!event.target.closest(".car-search-wrapper")) {
+
+            suggestionsBox.style.display = "none";
+
+        }
+
+    });
+
+</script>
+
+</body>
+</html>

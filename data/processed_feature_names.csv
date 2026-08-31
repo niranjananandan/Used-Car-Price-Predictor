@@ -1,0 +1,1674 @@
+feature_name
+num__Kilometers_Driven
+num__Mileage
+num__Engine
+num__Power
+num__Seats
+num__Car_Age
+cat__Name_Ambassador Classic Nova Diesel
+cat__Name_Audi A3 35 TDI Attraction
+cat__Name_Audi A3 35 TDI Premium
+cat__Name_Audi A4 1.8 TFSI
+cat__Name_Audi A4 1.8 TFSI Technology Edition
+cat__Name_Audi A4 2.0 TDI
+cat__Name_Audi A4 2.0 TDI 177 Bhp Premium Plus
+cat__Name_Audi A4 2.0 TDI 177 Bhp Technology Edition
+cat__Name_Audi A4 2.0 TDI Multitronic
+cat__Name_Audi A4 2.0 TDI Premium Sport Limited Edition
+cat__Name_Audi A4 2.0 TFSI
+cat__Name_Audi A4 3.0 TDI Quattro
+cat__Name_Audi A4 3.0 TDI Quattro Premium
+cat__Name_Audi A4 30 TFSI Premium Plus
+cat__Name_Audi A4 35 TDI Premium
+cat__Name_Audi A4 35 TDI Premium Plus
+cat__Name_Audi A4 35 TDI Premium Sport
+cat__Name_Audi A4 35 TDI Technology
+cat__Name_Audi A4 35 TDI Technology Edition
+cat__Name_Audi A4 New 2.0 TDI Multitronic
+cat__Name_Audi A6 2.0 TDI Design Edition
+cat__Name_Audi A6 2.7 TDI
+cat__Name_Audi A6 2.8 FSI
+cat__Name_Audi A6 2011-2015 2.0 TDI
+cat__Name_Audi A6 2011-2015 2.0 TDI Premium Plus
+cat__Name_Audi A6 2011-2015 2.0 TDI Technology
+cat__Name_Audi A6 2011-2015 3.0 TDI Quattro Premium Plus
+cat__Name_Audi A6 2011-2015 35 TDI Premium
+cat__Name_Audi A6 2011-2015 35 TDI Technology
+cat__Name_Audi A6 2011-2015 35 TFSI Technology
+cat__Name_Audi A6 3.0 TDI quattro
+cat__Name_Audi A6 35 TDI Matrix
+cat__Name_Audi A6 35 TFSI Matrix
+cat__Name_Audi A7 2011-2015 3.0 TDI Quattro
+cat__Name_Audi Q3 2.0 TDI
+cat__Name_Audi Q3 2.0 TDI Quattro
+cat__Name_Audi Q3 2012-2015 2.0 TDI Quattro Premium Plus
+cat__Name_Audi Q3 2012-2015 35 TDI Quattro Premium
+cat__Name_Audi Q3 2012-2015 35 TDI Quattro Premium Plus
+cat__Name_Audi Q3 30 TDI Premium FWD
+cat__Name_Audi Q3 35 TDI Quattro Premium
+cat__Name_Audi Q3 35 TDI Quattro Premium Plus
+cat__Name_Audi Q5 2.0 TDI
+cat__Name_Audi Q5 2.0 TDI Premium Plus
+cat__Name_Audi Q5 2.0 TDI Technology
+cat__Name_Audi Q5 2008-2012 2.0 TDI
+cat__Name_Audi Q5 2008-2012 2.0 TFSI Quattro
+cat__Name_Audi Q5 2008-2012 3.0 TDI
+cat__Name_Audi Q5 3.0 TDI Quattro
+cat__Name_Audi Q5 3.0 TDI Quattro Technology
+cat__Name_Audi Q5 30 TDI quattro Premium
+cat__Name_Audi Q5 30 TDI quattro Premium Plus
+cat__Name_Audi Q7 3.0 TDI Quattro Premium Plus
+cat__Name_Audi Q7 3.0 TDI Quattro Technology
+cat__Name_Audi Q7 3.0 TDI quattro
+cat__Name_Audi Q7 35 TDI Quattro Premium Plus
+cat__Name_Audi Q7 35 TDI Quattro Technology
+cat__Name_Audi Q7 4.2 TDI Quattro Technology
+cat__Name_Audi Q7 45 TDI Quattro Premium Plus
+cat__Name_Audi Q7 45 TDI Quattro Technology
+cat__Name_Audi RS5 Coupe
+cat__Name_Audi TT 2.0 TFSI
+cat__Name_Audi TT 40 TFSI
+cat__Name_BMW 1 Series 118d Base
+cat__Name_BMW 3 Series 2005-2011 325i Sedan
+cat__Name_BMW 3 Series 318i Sedan
+cat__Name_BMW 3 Series 320d
+cat__Name_BMW 3 Series 320d Corporate Edition
+cat__Name_BMW 3 Series 320d Dynamic
+cat__Name_BMW 3 Series 320d GT Luxury Line
+cat__Name_BMW 3 Series 320d Highline
+cat__Name_BMW 3 Series 320d Luxury Line
+cat__Name_BMW 3 Series 320d Luxury Plus
+cat__Name_BMW 3 Series 320d M Sport
+cat__Name_BMW 3 Series 320d Prestige
+cat__Name_BMW 3 Series 320d Sedan
+cat__Name_BMW 3 Series 320d Sport
+cat__Name_BMW 3 Series 320d Sport Line
+cat__Name_BMW 3 Series 320i
+cat__Name_BMW 3 Series 320i Sedan
+cat__Name_BMW 3 Series 330 Ci Convertible
+cat__Name_BMW 3 Series 330d Convertible
+cat__Name_BMW 3 Series 330i
+cat__Name_BMW 3 Series GT 320d Luxury Line
+cat__Name_BMW 3 Series Luxury Line
+cat__Name_BMW 3 Series Sport
+cat__Name_BMW 5 Series 2003-2012 520d
+cat__Name_BMW 5 Series 2003-2012 525d
+cat__Name_BMW 5 Series 2003-2012 530d
+cat__Name_BMW 5 Series 2003-2012 530d Highline
+cat__Name_BMW 5 Series 2003-2012 540i Sedan
+cat__Name_BMW 5 Series 2007-2010 525d Sedan
+cat__Name_BMW 5 Series 2010-2013 525i
+cat__Name_BMW 5 Series 2013-2017 520d Luxury Line
+cat__Name_BMW 5 Series 2013-2017 525d Luxury Line
+cat__Name_BMW 5 Series 2013-2017 530d M Sport
+cat__Name_BMW 5 Series 520d Luxury Line
+cat__Name_BMW 5 Series 520d Sedan
+cat__Name_BMW 5 Series 520d Sport Line
+cat__Name_BMW 5 Series 523i Sedan
+cat__Name_BMW 5 Series 525d Sedan
+cat__Name_BMW 5 Series 530d Highline Sedan
+cat__Name_BMW 5 Series 530d M Sport
+cat__Name_BMW 5 Series 530i Sedan
+cat__Name_BMW 6 Series 630i Coupe
+cat__Name_BMW 6 Series 640d Gran Coupe
+cat__Name_BMW 6 Series 650i Coupe
+cat__Name_BMW 6 Series Gran Coupe
+cat__Name_BMW 7 Series 2007-2012 730Ld
+cat__Name_BMW 7 Series 2007-2012 740Li
+cat__Name_BMW 7 Series 2007-2012 750Li
+cat__Name_BMW 7 Series 730Ld
+cat__Name_BMW 7 Series 730Ld Eminence
+cat__Name_BMW 7 Series 730Ld Sedan
+cat__Name_BMW 7 Series 740Li
+cat__Name_BMW X1 M Sport sDrive 20d
+cat__Name_BMW X1 sDrive 18i
+cat__Name_BMW X1 sDrive 20d Exclusive
+cat__Name_BMW X1 sDrive 20d Sportline
+cat__Name_BMW X1 sDrive 20d xLine
+cat__Name_BMW X1 sDrive20d
+cat__Name_BMW X1 xDrive 20d M Sport
+cat__Name_BMW X1 xDrive 20d xLine
+cat__Name_BMW X3 xDrive 20d Expedition
+cat__Name_BMW X3 xDrive 20d Luxury Line
+cat__Name_BMW X3 xDrive 20d xLine
+cat__Name_BMW X3 xDrive20d
+cat__Name_BMW X3 xDrive20d Advantage Edition
+cat__Name_BMW X3 xDrive20d Expedition
+cat__Name_BMW X3 xDrive20d xLine
+cat__Name_BMW X3 xDrive30d M Sport
+cat__Name_BMW X5 2014-2019 xDrive 30d Design Pure Experience 7 Seater
+cat__Name_BMW X5 3.0d
+cat__Name_BMW X5 X5 M
+cat__Name_BMW X5 xDrive 30d
+cat__Name_BMW X5 xDrive 30d Design Pure Experience 5 Seater
+cat__Name_BMW X5 xDrive 30d M Sport
+cat__Name_BMW X6 xDrive 40d
+cat__Name_BMW X6 xDrive 40d M Sport
+cat__Name_BMW X6 xDrive30d
+cat__Name_BMW Z4 2009-2013 35i
+cat__Name_BMW Z4 2009-2013 Roadster 2.5i
+cat__Name_Bentley Continental Flying Spur
+cat__Name_Chevrolet Aveo 1.4
+cat__Name_Chevrolet Aveo 1.4 LS
+cat__Name_Chevrolet Aveo 1.4 LT
+cat__Name_Chevrolet Aveo 1.6 LT
+cat__Name_Chevrolet Aveo U-VA 1.2 LS
+cat__Name_Chevrolet Aveo U-VA 1.2 LT
+cat__Name_Chevrolet Beat Diesel
+cat__Name_Chevrolet Beat Diesel LS
+cat__Name_Chevrolet Beat Diesel LT
+cat__Name_Chevrolet Beat LS
+cat__Name_Chevrolet Beat LT
+cat__Name_Chevrolet Beat LT Option
+cat__Name_Chevrolet Captiva LT
+cat__Name_Chevrolet Cruze LTZ
+cat__Name_Chevrolet Cruze LTZ AT
+cat__Name_Chevrolet Enjoy 1.3 TCDi LS 8
+cat__Name_Chevrolet Enjoy 1.3 TCDi LTZ 8
+cat__Name_Chevrolet Enjoy 1.4 LS 8
+cat__Name_Chevrolet Enjoy Petrol LS 7 Seater
+cat__Name_Chevrolet Enjoy TCDi LS 8 Seater
+cat__Name_Chevrolet Enjoy TCDi LTZ 7 Seater
+cat__Name_Chevrolet Optra 1.6 LS
+cat__Name_Chevrolet Optra 1.6 LT Royale
+cat__Name_Chevrolet Optra Magnum 1.6 LS BS3
+cat__Name_Chevrolet Optra Magnum 1.6 LS Petrol
+cat__Name_Chevrolet Optra Magnum 1.6 LT ABS BS3
+cat__Name_Chevrolet Optra Magnum 2.0 LS BSIII
+cat__Name_Chevrolet Optra Magnum 2.0 LT
+cat__Name_Chevrolet Optra Magnum 2.0 LT BS3
+cat__Name_Chevrolet Sail 1.2 LS
+cat__Name_Chevrolet Sail Hatchback 1.2 LS
+cat__Name_Chevrolet Sail Hatchback 1.2 LS ABS
+cat__Name_Chevrolet Sail LT ABS
+cat__Name_Chevrolet Spark 1.0 LS
+cat__Name_Chevrolet Spark 1.0 LT
+cat__Name_Chevrolet Tavera LS B3 10 Seats BSIII
+cat__Name_Chevrolet Tavera LT 9 Str BS IV
+cat__Name_Datsun GO NXT
+cat__Name_Datsun GO Plus A
+cat__Name_Datsun GO Plus T
+cat__Name_Datsun GO Plus T Petrol
+cat__Name_Datsun GO T Option
+cat__Name_Datsun Redi GO Sport
+cat__Name_Datsun redi-GO S
+cat__Name_Datsun redi-GO T
+cat__Name_Datsun redi-GO T Option
+cat__Name_Fiat Avventura MULTIJET Emotion
+cat__Name_Fiat Grande Punto 1.2 Dynamic
+cat__Name_Fiat Grande Punto 1.3 Emotion (Diesel)
+cat__Name_Fiat Grande Punto 1.4 Emotion
+cat__Name_Fiat Linea 1.3 Emotion
+cat__Name_Fiat Linea Classic Plus 1.3 Multijet
+cat__Name_Fiat Linea Emotion
+cat__Name_Fiat Linea Emotion (Diesel)
+cat__Name_Fiat Linea Emotion Pack (Diesel)
+cat__Name_Fiat Linea T Jet
+cat__Name_Fiat Linea T-Jet Active
+cat__Name_Fiat Punto 1.3 Emotion
+cat__Name_Fiat Punto 1.4 Emotion
+cat__Name_Fiat Punto EVO 1.2 Emotion
+cat__Name_Force One LX 4x4
+cat__Name_Force One LX ABS 7 Seating
+cat__Name_Ford Aspire Ambiente Diesel
+cat__Name_Ford Aspire Titanium Diesel
+cat__Name_Ford Aspire Titanium Plus Diesel
+cat__Name_Ford Classic 1.4 Duratorq Titanium
+cat__Name_Ford EcoSport 1.0 Ecoboost Titanium Plus
+cat__Name_Ford EcoSport 1.0 Ecoboost Titanium Plus BE
+cat__Name_Ford EcoSport 1.5 Diesel Titanium
+cat__Name_Ford EcoSport 1.5 Diesel Titanium Plus
+cat__Name_Ford EcoSport 1.5 Diesel Trend
+cat__Name_Ford EcoSport 1.5 Petrol Titanium
+cat__Name_Ford EcoSport 1.5 Petrol Titanium Plus AT
+cat__Name_Ford EcoSport 1.5 Petrol Trend
+cat__Name_Ford EcoSport 1.5 TDCi Ambiente
+cat__Name_Ford EcoSport 1.5 TDCi Titanium
+cat__Name_Ford EcoSport 1.5 TDCi Trend
+cat__Name_Ford EcoSport 1.5 TDCi Trend Plus
+cat__Name_Ford EcoSport 1.5 TDCi Trend Plus BE
+cat__Name_Ford EcoSport 1.5 Ti VCT AT Titanium
+cat__Name_Ford EcoSport 1.5 Ti VCT AT Titanium BE
+cat__Name_Ford EcoSport 1.5 Ti VCT MT Signature
+cat__Name_Ford EcoSport 1.5 Ti VCT MT Titanium
+cat__Name_Ford EcoSport 1.5 Ti VCT MT Titanium BE
+cat__Name_Ford Ecosport 1.0 Ecoboost Platinum Edition
+cat__Name_Ford Ecosport 1.0 Ecoboost Titanium
+cat__Name_Ford Ecosport 1.5 DV5 MT Ambiente
+cat__Name_Ford Ecosport 1.5 DV5 MT Titanium
+cat__Name_Ford Ecosport 1.5 DV5 MT Titanium Optional
+cat__Name_Ford Ecosport 1.5 DV5 MT Trend
+cat__Name_Ford Ecosport 1.5 Ti VCT AT Titanium
+cat__Name_Ford Ecosport 1.5 Ti VCT MT Titanium
+cat__Name_Ford Ecosport 1.5 Ti VCT MT Trend
+cat__Name_Ford Ecosport Signature Edition Diesel
+cat__Name_Ford Endeavour 2.2 Titanium AT 4X2
+cat__Name_Ford Endeavour 2.2 Trend AT 4X2
+cat__Name_Ford Endeavour 2.2 Trend MT 4X4
+cat__Name_Ford Endeavour 2.5L 4X2
+cat__Name_Ford Endeavour 2.5L 4X2 MT
+cat__Name_Ford Endeavour 3.0L 4X4 AT
+cat__Name_Ford Endeavour 3.2 Titanium AT 4X4
+cat__Name_Ford Endeavour 3.2 Trend AT 4X4
+cat__Name_Ford Endeavour 4x2 XLT
+cat__Name_Ford Endeavour 4x2 XLT Limited Edition
+cat__Name_Ford Endeavour Hurricane Limited Edition
+cat__Name_Ford Endeavour Titanium 4X2
+cat__Name_Ford Endeavour XLT TDCi 4X2
+cat__Name_Ford Fiesta 1.4 Duratec EXI
+cat__Name_Ford Fiesta 1.4 Duratec ZXI
+cat__Name_Ford Fiesta 1.4 Duratorq EXI
+cat__Name_Ford Fiesta 1.4 Duratorq ZXI
+cat__Name_Ford Fiesta 1.4 SXi TDCi ABS
+cat__Name_Ford Fiesta 1.4 TDCi EXI
+cat__Name_Ford Fiesta 1.4 TDCi EXI Limited Edition
+cat__Name_Ford Fiesta 1.4 ZXi Duratec
+cat__Name_Ford Fiesta 1.4 ZXi Leather
+cat__Name_Ford Fiesta 1.4 ZXi TDCi ABS
+cat__Name_Ford Fiesta 1.5 TDCi Titanium
+cat__Name_Ford Fiesta 1.6 ZXI Duratec
+cat__Name_Ford Fiesta 1.6 ZXi ABS
+cat__Name_Ford Fiesta 1.6 ZXi Duratec
+cat__Name_Ford Fiesta 1.6 ZXi Leather
+cat__Name_Ford Fiesta Classic 1.4 Duratorq CLXI
+cat__Name_Ford Fiesta Classic 1.4 Duratorq LXI
+cat__Name_Ford Fiesta Diesel Style
+cat__Name_Ford Fiesta Diesel Titanium Plus
+cat__Name_Ford Fiesta Diesel Trend
+cat__Name_Ford Fiesta EXi 1.4 TDCi Ltd
+cat__Name_Ford Figo 1.2P Titanium MT
+cat__Name_Ford Figo 1.5D Titanium Plus MT
+cat__Name_Ford Figo 1.5D Trend MT
+cat__Name_Ford Figo 2015-2019 1.2P Sports Edition MT
+cat__Name_Ford Figo 2015-2019 1.2P Titanium MT
+cat__Name_Ford Figo 2015-2019 1.2P Titanium Opt MT
+cat__Name_Ford Figo 2015-2019 1.2P Trend MT
+cat__Name_Ford Figo 2015-2019 1.5D Ambiente MT
+cat__Name_Ford Figo 2015-2019 1.5D Titanium MT
+cat__Name_Ford Figo 2015-2019 1.5D Titanium Plus MT
+cat__Name_Ford Figo 2015-2019 1.5D Trend MT
+cat__Name_Ford Figo 2015-2019 1.5P Titanium AT
+cat__Name_Ford Figo Aspire 1.2 Ti-VCT Ambiente
+cat__Name_Ford Figo Aspire 1.2 Ti-VCT Titanium
+cat__Name_Ford Figo Aspire 1.2 Ti-VCT Trend
+cat__Name_Ford Figo Aspire 1.5 TDCi Titanium
+cat__Name_Ford Figo Aspire 1.5 TDCi Titanium Plus
+cat__Name_Ford Figo Aspire 1.5 TDCi Trend
+cat__Name_Ford Figo Aspire 1.5 Ti-VCT Titanium
+cat__Name_Ford Figo Diesel
+cat__Name_Ford Figo Diesel Celebration Edition
+cat__Name_Ford Figo Diesel EXI
+cat__Name_Ford Figo Diesel EXI Option
+cat__Name_Ford Figo Diesel LXI
+cat__Name_Ford Figo Diesel Titanium
+cat__Name_Ford Figo Diesel ZXI
+cat__Name_Ford Figo Petrol EXI
+cat__Name_Ford Figo Petrol LXI
+cat__Name_Ford Figo Petrol Titanium
+cat__Name_Ford Figo Petrol ZXI
+cat__Name_Ford Figo Titanium Diesel
+cat__Name_Ford Freestyle Titanium Petrol
+cat__Name_Ford Freestyle Titanium Plus Petrol
+cat__Name_Ford Fusion Plus 1.4 TDCi Diesel
+cat__Name_Ford Ikon 1.3 CLXi
+cat__Name_Ford Ikon 1.3 Flair
+cat__Name_Ford Ikon 1.3 LXi NXt
+cat__Name_Ford Ikon 1.4 TDCi DuraTorq
+cat__Name_Ford Ikon 1.6 ZXI NXt
+cat__Name_Honda Accord 2.4 A/T
+cat__Name_Honda Accord 2.4 AT
+cat__Name_Honda Accord 2.4 Elegance A/T
+cat__Name_Honda Accord 2.4 Elegance M/T
+cat__Name_Honda Accord 2.4 Inspire M/T
+cat__Name_Honda Accord 2.4 M/T
+cat__Name_Honda Accord 2.4 MT
+cat__Name_Honda Accord 2001-2003 2.0 AT
+cat__Name_Honda Accord 2001-2003 2.3 VTi L AT
+cat__Name_Honda Accord V6 AT
+cat__Name_Honda Accord VTi-L AT
+cat__Name_Honda Accord VTi-L MT
+cat__Name_Honda Amaze E i-Dtech
+cat__Name_Honda Amaze E i-Vtech
+cat__Name_Honda Amaze EX i-Dtech
+cat__Name_Honda Amaze EX i-Vtech
+cat__Name_Honda Amaze S AT i-Vtech
+cat__Name_Honda Amaze S Diesel
+cat__Name_Honda Amaze S Petrol
+cat__Name_Honda Amaze S i-DTEC
+cat__Name_Honda Amaze S i-Dtech
+cat__Name_Honda Amaze S i-VTEC
+cat__Name_Honda Amaze S i-Vtech
+cat__Name_Honda Amaze SX i-DTEC
+cat__Name_Honda Amaze SX i-VTEC
+cat__Name_Honda Amaze V CVT Petrol
+cat__Name_Honda Amaze V Petrol
+cat__Name_Honda Amaze VX AT i-Vtech
+cat__Name_Honda Amaze VX O i VTEC
+cat__Name_Honda Amaze VX Petrol
+cat__Name_Honda Amaze VX i-DTEC
+cat__Name_Honda Amaze VX i-VTEC
+cat__Name_Honda Amaze VX i-Vtech
+cat__Name_Honda BR-V i-DTEC VX MT
+cat__Name_Honda BR-V i-VTEC S MT
+cat__Name_Honda BRV i-VTEC V CVT
+cat__Name_Honda BRV i-VTEC V MT
+cat__Name_Honda Brio 1.2 S MT
+cat__Name_Honda Brio 1.2 S Option MT
+cat__Name_Honda Brio 1.2 VX MT
+cat__Name_Honda Brio E MT
+cat__Name_Honda Brio EX MT
+cat__Name_Honda Brio S MT
+cat__Name_Honda Brio S Option AT
+cat__Name_Honda Brio S Option MT
+cat__Name_Honda Brio V MT
+cat__Name_Honda Brio VX
+cat__Name_Honda Brio VX AT
+cat__Name_Honda CR-V 2.0 AT
+cat__Name_Honda CR-V 2.0L 2WD AT
+cat__Name_Honda CR-V 2.0L 2WD MT
+cat__Name_Honda CR-V 2.4 4WD AT
+cat__Name_Honda CR-V 2.4 AT
+cat__Name_Honda CR-V 2.4 MT
+cat__Name_Honda CR-V 2.4L 4WD AT
+cat__Name_Honda CR-V 2.4L 4WD AT AVN
+cat__Name_Honda CR-V AT With Sun Roof
+cat__Name_Honda CR-V RVi MT
+cat__Name_Honda City 1.3 EXI
+cat__Name_Honda City 1.3 EXI S
+cat__Name_Honda City 1.5 E MT
+cat__Name_Honda City 1.5 EXI
+cat__Name_Honda City 1.5 EXI AT
+cat__Name_Honda City 1.5 EXI S
+cat__Name_Honda City 1.5 GXI
+cat__Name_Honda City 1.5 S AT
+cat__Name_Honda City 1.5 S MT
+cat__Name_Honda City 1.5 V AT
+cat__Name_Honda City 1.5 V AT Exclusive
+cat__Name_Honda City 1.5 V AT Sunroof
+cat__Name_Honda City 1.5 V MT
+cat__Name_Honda City 1.5 V MT Exclusive
+cat__Name_Honda City 1.5 V MT Sunroof
+cat__Name_Honda City V AT
+cat__Name_Honda City V MT
+cat__Name_Honda City V MT AVN
+cat__Name_Honda City V MT Exclusive
+cat__Name_Honda City ZX CVT
+cat__Name_Honda City ZX EXi
+cat__Name_Honda City ZX GXi
+cat__Name_Honda City ZX VTEC
+cat__Name_Honda City i DTEC S
+cat__Name_Honda City i DTEC SV
+cat__Name_Honda City i DTEC V
+cat__Name_Honda City i DTEC VX
+cat__Name_Honda City i DTEC VX Option
+cat__Name_Honda City i DTec S
+cat__Name_Honda City i DTec SV
+cat__Name_Honda City i DTec V
+cat__Name_Honda City i DTec VX
+cat__Name_Honda City i VTEC CVT SV
+cat__Name_Honda City i VTEC CVT VX
+cat__Name_Honda City i VTEC E
+cat__Name_Honda City i VTEC S
+cat__Name_Honda City i VTEC SV
+cat__Name_Honda City i VTEC V
+cat__Name_Honda City i VTEC VX
+cat__Name_Honda City i VTEC VX Option
+cat__Name_Honda City i-DTEC SV
+cat__Name_Honda City i-DTEC ZX
+cat__Name_Honda City i-VTEC CVT V
+cat__Name_Honda City i-VTEC CVT VX
+cat__Name_Honda City i-VTEC CVT ZX
+cat__Name_Honda City i-VTEC S
+cat__Name_Honda City i-VTEC V
+cat__Name_Honda City i-VTEC VX
+cat__Name_Honda Civic 2006-2010 1.8 (E) MT
+cat__Name_Honda Civic 2006-2010 1.8 MT Sport
+cat__Name_Honda Civic 2006-2010 1.8 S AT
+cat__Name_Honda Civic 2006-2010 1.8 S MT
+cat__Name_Honda Civic 2006-2010 1.8 V AT
+cat__Name_Honda Civic 2006-2010 1.8 V MT
+cat__Name_Honda Civic 2010-2013 1.8 S MT
+cat__Name_Honda Civic 2010-2013 1.8 V AT Sunroof
+cat__Name_Honda Civic 2010-2013 1.8 V MT
+cat__Name_Honda Jazz 1.2 E i VTEC
+cat__Name_Honda Jazz 1.2 S i VTEC
+cat__Name_Honda Jazz 1.2 SV i VTEC
+cat__Name_Honda Jazz 1.2 V AT i VTEC Privilege
+cat__Name_Honda Jazz 1.2 V CVT i VTEC
+cat__Name_Honda Jazz 1.2 V i VTEC
+cat__Name_Honda Jazz 1.2 VX i VTEC
+cat__Name_Honda Jazz 1.5 S i DTEC
+cat__Name_Honda Jazz 1.5 SV i DTEC
+cat__Name_Honda Jazz 1.5 V i DTEC
+cat__Name_Honda Jazz 1.5 VX i DTEC
+cat__Name_Honda Jazz Active
+cat__Name_Honda Jazz Exclusive CVT
+cat__Name_Honda Jazz Mode
+cat__Name_Honda Jazz S
+cat__Name_Honda Jazz Select Edition
+cat__Name_Honda Jazz V
+cat__Name_Honda Jazz V CVT
+cat__Name_Honda Jazz VX
+cat__Name_Honda Jazz VX Diesel
+cat__Name_Honda Mobilio E i DTEC
+cat__Name_Honda Mobilio E i VTEC
+cat__Name_Honda Mobilio RS Option i DTEC
+cat__Name_Honda Mobilio RS i DTEC
+cat__Name_Honda Mobilio S i DTEC
+cat__Name_Honda Mobilio S i VTEC
+cat__Name_Honda Mobilio V Option i DTEC
+cat__Name_Honda Mobilio V i DTEC
+cat__Name_Honda WRV i-VTEC VX
+cat__Name_Hyundai Accent CRDi
+cat__Name_Hyundai Accent Executive
+cat__Name_Hyundai Accent GLE
+cat__Name_Hyundai Accent GLE 1
+cat__Name_Hyundai Accent GLS
+cat__Name_Hyundai Accent GLS 1.6
+cat__Name_Hyundai Creta 1.4 CRDi S Plus
+cat__Name_Hyundai Creta 1.4 E Plus Diesel
+cat__Name_Hyundai Creta 1.6 CRDi AT SX Plus
+cat__Name_Hyundai Creta 1.6 CRDi SX
+cat__Name_Hyundai Creta 1.6 CRDi SX Option
+cat__Name_Hyundai Creta 1.6 SX
+cat__Name_Hyundai Creta 1.6 SX Automatic Diesel
+cat__Name_Hyundai Creta 1.6 SX Option
+cat__Name_Hyundai Creta 1.6 SX Option Diesel
+cat__Name_Hyundai Creta 1.6 SX Option Executive
+cat__Name_Hyundai Creta 1.6 SX Plus Diesel
+cat__Name_Hyundai Creta 1.6 SX Plus Dual Tone Petrol
+cat__Name_Hyundai Creta 1.6 SX Plus Petrol Automatic
+cat__Name_Hyundai Creta 1.6 VTVT E Plus
+cat__Name_Hyundai Creta 1.6 VTVT S
+cat__Name_Hyundai EON 1.0 Kappa Magna Plus Optional
+cat__Name_Hyundai EON D Lite
+cat__Name_Hyundai EON D Lite Plus
+cat__Name_Hyundai EON Era
+cat__Name_Hyundai EON Era Plus
+cat__Name_Hyundai EON Magna
+cat__Name_Hyundai EON Magna Plus
+cat__Name_Hyundai EON Sportz
+cat__Name_Hyundai Elantra 2.0 SX Option AT
+cat__Name_Hyundai Elantra CRDi S
+cat__Name_Hyundai Elantra CRDi SX
+cat__Name_Hyundai Elantra CRDi SX AT
+cat__Name_Hyundai Elantra SX
+cat__Name_Hyundai Elite i20 Asta Option
+cat__Name_Hyundai Elite i20 Diesel Asta Option
+cat__Name_Hyundai Elite i20 Petrol Asta
+cat__Name_Hyundai Elite i20 Petrol Sportz
+cat__Name_Hyundai Elite i20 Sportz Plus
+cat__Name_Hyundai Getz 1.3 GLS
+cat__Name_Hyundai Getz 1.5 CRDi GVS
+cat__Name_Hyundai Getz GLE
+cat__Name_Hyundai Getz GLS
+cat__Name_Hyundai Getz GVS
+cat__Name_Hyundai Grand i10 1.2 CRDi Asta
+cat__Name_Hyundai Grand i10 1.2 CRDi Magna
+cat__Name_Hyundai Grand i10 1.2 CRDi Sportz
+cat__Name_Hyundai Grand i10 1.2 CRDi Sportz Option
+cat__Name_Hyundai Grand i10 1.2 Kappa Asta
+cat__Name_Hyundai Grand i10 1.2 Kappa Magna
+cat__Name_Hyundai Grand i10 1.2 Kappa Magna AT
+cat__Name_Hyundai Grand i10 1.2 Kappa Sportz
+cat__Name_Hyundai Grand i10 1.2 Kappa Sportz AT
+cat__Name_Hyundai Grand i10 1.2 Kappa Sportz Option
+cat__Name_Hyundai Grand i10 AT Asta
+cat__Name_Hyundai Grand i10 Asta
+cat__Name_Hyundai Grand i10 Asta Option
+cat__Name_Hyundai Grand i10 Asta Option AT
+cat__Name_Hyundai Grand i10 CRDi Asta
+cat__Name_Hyundai Grand i10 CRDi Era
+cat__Name_Hyundai Grand i10 CRDi Magna
+cat__Name_Hyundai Grand i10 CRDi SportZ Edition
+cat__Name_Hyundai Grand i10 CRDi Sportz
+cat__Name_Hyundai Grand i10 CRDi Sportz Celebration Edition
+cat__Name_Hyundai Grand i10 Era
+cat__Name_Hyundai Grand i10 Magna
+cat__Name_Hyundai Grand i10 Magna AT
+cat__Name_Hyundai Grand i10 SportZ Edition
+cat__Name_Hyundai Grand i10 Sportz
+cat__Name_Hyundai Santa Fe 2WD AT
+cat__Name_Hyundai Santa Fe 4WD AT
+cat__Name_Hyundai Santa Fe 4X2
+cat__Name_Hyundai Santa Fe 4X4
+cat__Name_Hyundai Santa Fe 4x4 AT
+cat__Name_Hyundai Santro D Lite
+cat__Name_Hyundai Santro GLS II - Euro II
+cat__Name_Hyundai Santro LP zipPlus
+cat__Name_Hyundai Santro Xing GL
+cat__Name_Hyundai Santro Xing GL Plus
+cat__Name_Hyundai Santro Xing GLS
+cat__Name_Hyundai Santro Xing XG
+cat__Name_Hyundai Sonata 2.4 GDI
+cat__Name_Hyundai Sonata Embera 2.0L CRDi MT
+cat__Name_Hyundai Sonata GOLD
+cat__Name_Hyundai Sonata Transform 2.4 GDi AT
+cat__Name_Hyundai Tucson CRDi
+cat__Name_Hyundai Verna 1.4 CRDi
+cat__Name_Hyundai Verna 1.4 CRDi GL
+cat__Name_Hyundai Verna 1.4 CX VTVT
+cat__Name_Hyundai Verna 1.4 EX
+cat__Name_Hyundai Verna 1.4 VTVT
+cat__Name_Hyundai Verna 1.6 CRDI
+cat__Name_Hyundai Verna 1.6 CRDI AT SX Option
+cat__Name_Hyundai Verna 1.6 CRDI SX Option
+cat__Name_Hyundai Verna 1.6 CRDi AT S
+cat__Name_Hyundai Verna 1.6 CRDi AT SX
+cat__Name_Hyundai Verna 1.6 CRDi EX AT
+cat__Name_Hyundai Verna 1.6 CRDi EX MT
+cat__Name_Hyundai Verna 1.6 CRDi S
+cat__Name_Hyundai Verna 1.6 CRDi SX
+cat__Name_Hyundai Verna 1.6 EX VTVT
+cat__Name_Hyundai Verna 1.6 SX
+cat__Name_Hyundai Verna 1.6 SX CRDI (O) AT
+cat__Name_Hyundai Verna 1.6 SX CRDi (O)
+cat__Name_Hyundai Verna 1.6 SX VTVT
+cat__Name_Hyundai Verna 1.6 SX VTVT (O)
+cat__Name_Hyundai Verna 1.6 SX VTVT (O) AT
+cat__Name_Hyundai Verna 1.6 SX VTVT AT
+cat__Name_Hyundai Verna 1.6 VTVT
+cat__Name_Hyundai Verna 1.6 VTVT AT SX
+cat__Name_Hyundai Verna 1.6 VTVT EX AT
+cat__Name_Hyundai Verna CRDi
+cat__Name_Hyundai Verna CRDi 1.6 AT SX Option
+cat__Name_Hyundai Verna CRDi 1.6 AT SX Plus
+cat__Name_Hyundai Verna CRDi 1.6 SX Option
+cat__Name_Hyundai Verna CRDi ABS
+cat__Name_Hyundai Verna CRDi SX
+cat__Name_Hyundai Verna CRDi SX ABS
+cat__Name_Hyundai Verna SX CRDi AT
+cat__Name_Hyundai Verna Transform CRDi VGT SX ABS
+cat__Name_Hyundai Verna Transform SX VGT CRDi
+cat__Name_Hyundai Verna Transform Xxi ABS
+cat__Name_Hyundai Verna VTVT 1.6 AT EX
+cat__Name_Hyundai Verna VTVT 1.6 AT SX Option
+cat__Name_Hyundai Verna VTVT 1.6 AT SX Plus
+cat__Name_Hyundai Verna VTVT 1.6 SX
+cat__Name_Hyundai Verna VTVT 1.6 SX Option
+cat__Name_Hyundai Verna XXi ABS (Petrol)
+cat__Name_Hyundai Verna Xi (Petrol)
+cat__Name_Hyundai Xcent 1.1 CRDi Base
+cat__Name_Hyundai Xcent 1.1 CRDi S
+cat__Name_Hyundai Xcent 1.1 CRDi S Option
+cat__Name_Hyundai Xcent 1.1 CRDi SX
+cat__Name_Hyundai Xcent 1.2 CRDi E Plus
+cat__Name_Hyundai Xcent 1.2 CRDi S
+cat__Name_Hyundai Xcent 1.2 Kappa AT S Option
+cat__Name_Hyundai Xcent 1.2 Kappa AT SX Option
+cat__Name_Hyundai Xcent 1.2 Kappa Base
+cat__Name_Hyundai Xcent 1.2 Kappa S
+cat__Name_Hyundai Xcent 1.2 Kappa S Option
+cat__Name_Hyundai Xcent 1.2 Kappa SX
+cat__Name_Hyundai Xcent 1.2 Kappa SX Option
+cat__Name_Hyundai Xcent 1.2 VTVT E
+cat__Name_Hyundai Xcent 1.2 VTVT E Plus
+cat__Name_Hyundai Xcent 1.2 VTVT S
+cat__Name_Hyundai Xcent 1.2 VTVT SX
+cat__Name_Hyundai i10 Asta
+cat__Name_Hyundai i10 Asta 1.2 AT with Sunroof
+cat__Name_Hyundai i10 Asta AT
+cat__Name_Hyundai i10 Asta Sunroof AT
+cat__Name_Hyundai i10 Era
+cat__Name_Hyundai i10 Era 1.1
+cat__Name_Hyundai i10 Era 1.1 iTech SE
+cat__Name_Hyundai i10 Magna
+cat__Name_Hyundai i10 Magna 1.1
+cat__Name_Hyundai i10 Magna 1.1 iTech SE
+cat__Name_Hyundai i10 Magna 1.1L
+cat__Name_Hyundai i10 Magna 1.2
+cat__Name_Hyundai i10 Magna 1.2 iTech SE
+cat__Name_Hyundai i10 Magna AT
+cat__Name_Hyundai i10 Magna Optional 1.1L
+cat__Name_Hyundai i10 Magna(O) with Sun Roof
+cat__Name_Hyundai i10 Sportz
+cat__Name_Hyundai i10 Sportz 1.1L
+cat__Name_Hyundai i10 Sportz 1.2
+cat__Name_Hyundai i10 Sportz 1.2 AT
+cat__Name_Hyundai i10 Sportz AT
+cat__Name_Hyundai i10 Sportz Option
+cat__Name_Hyundai i20 1.2 Asta
+cat__Name_Hyundai i20 1.2 Asta Option
+cat__Name_Hyundai i20 1.2 Asta with AVN
+cat__Name_Hyundai i20 1.2 Era
+cat__Name_Hyundai i20 1.2 Magna
+cat__Name_Hyundai i20 1.2 Magna Executive
+cat__Name_Hyundai i20 1.2 Sportz
+cat__Name_Hyundai i20 1.2 Sportz Option
+cat__Name_Hyundai i20 1.2 Spotz
+cat__Name_Hyundai i20 1.4 Asta
+cat__Name_Hyundai i20 1.4 Asta (AT)
+cat__Name_Hyundai i20 1.4 Asta CRDi with AVN
+cat__Name_Hyundai i20 1.4 Asta Option
+cat__Name_Hyundai i20 1.4 CRDi Asta
+cat__Name_Hyundai i20 1.4 CRDi Magna
+cat__Name_Hyundai i20 1.4 CRDi Sportz
+cat__Name_Hyundai i20 1.4 Magna ABS
+cat__Name_Hyundai i20 1.4 Sportz
+cat__Name_Hyundai i20 2015-2017 1.2 Asta with AVN
+cat__Name_Hyundai i20 2015-2017 Asta
+cat__Name_Hyundai i20 2015-2017 Asta 1.2
+cat__Name_Hyundai i20 2015-2017 Magna
+cat__Name_Hyundai i20 2015-2017 Magna 1.2
+cat__Name_Hyundai i20 2015-2017 Sportz 1.2
+cat__Name_Hyundai i20 2015-2017 Sportz AT 1.4
+cat__Name_Hyundai i20 Active 1.2 S
+cat__Name_Hyundai i20 Active 1.2 SX
+cat__Name_Hyundai i20 Active 1.2 SX Dual Tone
+cat__Name_Hyundai i20 Active 1.4 SX
+cat__Name_Hyundai i20 Active 1.4 SX Dual Tone
+cat__Name_Hyundai i20 Active SX Petrol
+cat__Name_Hyundai i20 Asta
+cat__Name_Hyundai i20 Asta (o)
+cat__Name_Hyundai i20 Asta (o) 1.4 CRDi (Diesel)
+cat__Name_Hyundai i20 Asta 1.2
+cat__Name_Hyundai i20 Asta 1.4 CRDi
+cat__Name_Hyundai i20 Asta 1.4 CRDi (Diesel)
+cat__Name_Hyundai i20 Asta Option 1.2
+cat__Name_Hyundai i20 Asta Option 1.4 CRDi
+cat__Name_Hyundai i20 Asta Optional with Sunroof 1.2
+cat__Name_Hyundai i20 Diesel Asta Option
+cat__Name_Hyundai i20 Era 1.4 CRDi
+cat__Name_Hyundai i20 Magna
+cat__Name_Hyundai i20 Magna 1.2
+cat__Name_Hyundai i20 Magna 1.4 CRDi
+cat__Name_Hyundai i20 Magna 1.4 CRDi (Diesel)
+cat__Name_Hyundai i20 Magna Optional 1.2
+cat__Name_Hyundai i20 Magna Optional 1.4 CRDi
+cat__Name_Hyundai i20 Sportz 1.2
+cat__Name_Hyundai i20 Sportz 1.4 CRDi
+cat__Name_Hyundai i20 Sportz AT 1.4
+cat__Name_Hyundai i20 Sportz Diesel
+cat__Name_Hyundai i20 Sportz Option
+cat__Name_Hyundai i20 Sportz Option 1.2
+cat__Name_Hyundai i20 Sportz Option Diesel
+cat__Name_Hyundai i20 Sportz Petrol
+cat__Name_ISUZU D-MAX V-Cross 4X4
+cat__Name_Isuzu MUX 4WD
+cat__Name_Jaguar F Type 5.0 V8 S
+cat__Name_Jaguar XE 2.0L Diesel Prestige
+cat__Name_Jaguar XE Portfolio
+cat__Name_Jaguar XF 2.0 Diesel Portfolio
+cat__Name_Jaguar XF 2.2 Litre Executive
+cat__Name_Jaguar XF 2.2 Litre Luxury
+cat__Name_Jaguar XF 3.0 Litre S Premium Luxury
+cat__Name_Jaguar XF Diesel
+cat__Name_Jaguar XJ 2.0L Portfolio
+cat__Name_Jaguar XJ 3.0L Portfolio
+cat__Name_Jaguar XJ 3.0L Premium Luxury
+cat__Name_Jeep Compass 1.4 Limited Option
+cat__Name_Jeep Compass 2.0 Limited
+cat__Name_Jeep Compass 2.0 Limited 4X4
+cat__Name_Jeep Compass 2.0 Limited Option 4X4
+cat__Name_Jeep Compass 2.0 Longitude
+cat__Name_Jeep Compass 2.0 Sport
+cat__Name_Land Rover Discovery 3 TDV6 Diesel Automatic
+cat__Name_Land Rover Discovery 4 TDV6 SE
+cat__Name_Land Rover Discovery SE 3.0 TD6
+cat__Name_Land Rover Discovery Sport SD4 HSE Luxury
+cat__Name_Land Rover Discovery Sport TD4 HSE
+cat__Name_Land Rover Discovery Sport TD4 HSE 7S
+cat__Name_Land Rover Discovery Sport TD4 S
+cat__Name_Land Rover Freelander 2 HSE
+cat__Name_Land Rover Freelander 2 HSE SD4
+cat__Name_Land Rover Freelander 2 SE
+cat__Name_Land Rover Freelander 2 TD4 HSE
+cat__Name_Land Rover Freelander 2 TD4 SE
+cat__Name_Land Rover Range Rover 2.2L Dynamic
+cat__Name_Land Rover Range Rover 2.2L Prestige
+cat__Name_Land Rover Range Rover 2.2L Pure
+cat__Name_Land Rover Range Rover 3.0 D
+cat__Name_Land Rover Range Rover 3.0 Diesel LWB Vogue
+cat__Name_Land Rover Range Rover 3.6 TDV8 Vogue SE
+cat__Name_Land Rover Range Rover 3.6 TDV8 Vogue SE Diesel
+cat__Name_Land Rover Range Rover Evoque 2.0 TD4 HSE Dynamic
+cat__Name_Land Rover Range Rover Evoque 2.0 TD4 Pure
+cat__Name_Land Rover Range Rover HSE Dynamic
+cat__Name_Land Rover Range Rover Sport 2005 2012 HSE
+cat__Name_Land Rover Range Rover Sport 2005 2012 Sport
+cat__Name_Land Rover Range Rover Sport HSE
+cat__Name_Land Rover Range Rover Sport SE
+cat__Name_Land Rover Range Rover TDV8 (Diesel)
+cat__Name_Land Rover Range Rover Vogue SE 4.4 SDV8
+cat__Name_Mahindra Bolero DI BSII
+cat__Name_Mahindra Bolero SLE
+cat__Name_Mahindra Bolero SLE BSIII
+cat__Name_Mahindra Bolero SLX 2WD
+cat__Name_Mahindra Bolero VLX BS IV
+cat__Name_Mahindra Bolero VLX CRDe
+cat__Name_Mahindra Bolero ZLX
+cat__Name_Mahindra Bolero ZLX BSIII
+cat__Name_Mahindra E Verito D4
+cat__Name_Mahindra KUV 100 G80 K6 Plus 5Str
+cat__Name_Mahindra KUV 100 G80 K8 Dual Tone
+cat__Name_Mahindra KUV 100 mFALCON D75 K4
+cat__Name_Mahindra KUV 100 mFALCON D75 K4 Plus
+cat__Name_Mahindra KUV 100 mFALCON D75 K4 Plus 5str
+cat__Name_Mahindra KUV 100 mFALCON D75 K6
+cat__Name_Mahindra KUV 100 mFALCON D75 K8
+cat__Name_Mahindra KUV 100 mFALCON D75 K8 Dual Tone
+cat__Name_Mahindra KUV 100 mFALCON G80 K2
+cat__Name_Mahindra KUV 100 mFALCON G80 K6 5str AW
+cat__Name_Mahindra KUV 100 mFALCON G80 K8
+cat__Name_Mahindra Logan Diesel 1.5 DLS
+cat__Name_Mahindra Logan Petrol 1.4 GLE
+cat__Name_Mahindra NuvoSport N6
+cat__Name_Mahindra Quanto C2
+cat__Name_Mahindra Quanto C4
+cat__Name_Mahindra Quanto C6
+cat__Name_Mahindra Quanto C8
+cat__Name_Mahindra Renault Logan 1.4 GLX Petrol
+cat__Name_Mahindra Renault Logan 1.5 DLE Diesel
+cat__Name_Mahindra Scorpio 1.99 S10
+cat__Name_Mahindra Scorpio 1.99 S10 4WD
+cat__Name_Mahindra Scorpio 1.99 S4 Plus
+cat__Name_Mahindra Scorpio 1.99 S8
+cat__Name_Mahindra Scorpio 2.6 CRDe
+cat__Name_Mahindra Scorpio 2.6 DX
+cat__Name_Mahindra Scorpio 2.6 LX
+cat__Name_Mahindra Scorpio 2.6 SLX CRDe
+cat__Name_Mahindra Scorpio 2009-2014 LX 2WD 7S
+cat__Name_Mahindra Scorpio 2009-2014 SLE 7S BSIV
+cat__Name_Mahindra Scorpio 2009-2014 VLX 2WD 7S BSIV
+cat__Name_Mahindra Scorpio 2009-2014 VLX 4WD AT 7S BSIV
+cat__Name_Mahindra Scorpio DX 2.6 Turbo 8 Str
+cat__Name_Mahindra Scorpio S10 4WD
+cat__Name_Mahindra Scorpio S10 7 Seater
+cat__Name_Mahindra Scorpio S10 AT 4WD
+cat__Name_Mahindra Scorpio S2 7 Seater
+cat__Name_Mahindra Scorpio S4 7 Seater
+cat__Name_Mahindra Scorpio S4 Plus
+cat__Name_Mahindra Scorpio S6 7 Seater
+cat__Name_Mahindra Scorpio S6 Plus 7 Seater
+cat__Name_Mahindra Scorpio S8 8 Seater
+cat__Name_Mahindra Scorpio SLE BSIII
+cat__Name_Mahindra Scorpio SLE BSIV
+cat__Name_Mahindra Scorpio SLX
+cat__Name_Mahindra Scorpio VLX
+cat__Name_Mahindra Scorpio VLX 2.2 mHawk Airbag BSIV
+cat__Name_Mahindra Scorpio VLX 2.2 mHawk BSIII
+cat__Name_Mahindra Scorpio VLX 2WD AT BSIV
+cat__Name_Mahindra Scorpio VLX 2WD Airbag BSIII
+cat__Name_Mahindra Scorpio VLX 2WD BSIV
+cat__Name_Mahindra Scorpio VLX 4WD
+cat__Name_Mahindra Scorpio VLX 4WD AIRBAG BSIV
+cat__Name_Mahindra Ssangyong Rexton RX5
+cat__Name_Mahindra Ssangyong Rexton RX7
+cat__Name_Mahindra TUV 300 2015-2019 T8
+cat__Name_Mahindra TUV 300 2015-2019 mHAWK100 T8
+cat__Name_Mahindra TUV 300 2015-2019 mHAWK100 T8 AMT
+cat__Name_Mahindra TUV 300 T8
+cat__Name_Mahindra TUV 300 T8 AMT
+cat__Name_Mahindra Thar CRDe
+cat__Name_Mahindra Thar CRDe AC
+cat__Name_Mahindra Thar DI 4X4
+cat__Name_Mahindra Verito 1.5 D4 BSIV
+cat__Name_Mahindra Verito 1.5 D6 BSIV
+cat__Name_Mahindra XUV300 W8 Diesel
+cat__Name_Mahindra XUV500 AT W10 AWD
+cat__Name_Mahindra XUV500 AT W10 FWD
+cat__Name_Mahindra XUV500 AT W8 FWD
+cat__Name_Mahindra XUV500 W10 1.99 mHawk
+cat__Name_Mahindra XUV500 W10 2WD
+cat__Name_Mahindra XUV500 W10 AWD
+cat__Name_Mahindra XUV500 W4
+cat__Name_Mahindra XUV500 W4 1.99 mHawk
+cat__Name_Mahindra XUV500 W6 2WD
+cat__Name_Mahindra XUV500 W7
+cat__Name_Mahindra XUV500 W8 1.99 mHawk
+cat__Name_Mahindra XUV500 W8 2WD
+cat__Name_Mahindra XUV500 W8 4WD
+cat__Name_Mahindra XUV500 W9 AT
+cat__Name_Mahindra Xylo D2 BS III
+cat__Name_Mahindra Xylo D2 BSIV
+cat__Name_Mahindra Xylo D2 Maxx
+cat__Name_Mahindra Xylo D4
+cat__Name_Mahindra Xylo D4 BS III
+cat__Name_Mahindra Xylo D4 BSIV
+cat__Name_Mahindra Xylo E2
+cat__Name_Mahindra Xylo E4
+cat__Name_Mahindra Xylo E4 ABS BS III
+cat__Name_Mahindra Xylo E8
+cat__Name_Mahindra Xylo E8 ABS BS IV
+cat__Name_Mahindra Xylo E8 BS IV
+cat__Name_Mahindra Xylo H4
+cat__Name_Maruti 800 AC
+cat__Name_Maruti 800 AC BSIII
+cat__Name_Maruti 800 AC Uniq
+cat__Name_Maruti 800 DX BSII
+cat__Name_Maruti 800 Std
+cat__Name_Maruti 800 Std BSIII
+cat__Name_Maruti A-Star AT VXI
+cat__Name_Maruti A-Star AT Vxi Aktiv
+cat__Name_Maruti A-Star Lxi
+cat__Name_Maruti A-Star Vxi
+cat__Name_Maruti Alto 800 2016-2019 LXI
+cat__Name_Maruti Alto 800 2016-2019 LXI Optional
+cat__Name_Maruti Alto 800 2016-2019 VXI
+cat__Name_Maruti Alto 800 LXI
+cat__Name_Maruti Alto 800 LXI Airbag
+cat__Name_Maruti Alto 800 VXI
+cat__Name_Maruti Alto K10 2010-2014 VXI
+cat__Name_Maruti Alto K10 LXI
+cat__Name_Maruti Alto K10 LXI Optional
+cat__Name_Maruti Alto K10 VXI
+cat__Name_Maruti Alto K10 VXI AGS
+cat__Name_Maruti Alto LX
+cat__Name_Maruti Alto LX BSIII
+cat__Name_Maruti Alto LXI
+cat__Name_Maruti Alto LXi
+cat__Name_Maruti Alto LXi BSII
+cat__Name_Maruti Alto LXi BSIII
+cat__Name_Maruti Alto Std
+cat__Name_Maruti Alto Vxi 1.1
+cat__Name_Maruti Baleno Alpha
+cat__Name_Maruti Baleno Alpha 1.2
+cat__Name_Maruti Baleno Alpha 1.3
+cat__Name_Maruti Baleno Alpha Automatic
+cat__Name_Maruti Baleno Alpha CVT
+cat__Name_Maruti Baleno Alpha Diesel
+cat__Name_Maruti Baleno Delta
+cat__Name_Maruti Baleno Delta 1.2
+cat__Name_Maruti Baleno Delta 1.3
+cat__Name_Maruti Baleno Delta Automatic
+cat__Name_Maruti Baleno Delta CVT
+cat__Name_Maruti Baleno LXI
+cat__Name_Maruti Baleno RS 1.0 Petrol
+cat__Name_Maruti Baleno RS Petrol
+cat__Name_Maruti Baleno Sigma 1.2
+cat__Name_Maruti Baleno Vxi - BSIII
+cat__Name_Maruti Baleno Zeta 1.2
+cat__Name_Maruti Baleno Zeta Automatic
+cat__Name_Maruti Baleno Zeta CVT
+cat__Name_Maruti Celerio LDi
+cat__Name_Maruti Celerio LXI
+cat__Name_Maruti Celerio LXI MT
+cat__Name_Maruti Celerio VXI
+cat__Name_Maruti Celerio VXI AMT
+cat__Name_Maruti Celerio VXI AT
+cat__Name_Maruti Celerio VXI AT Optional
+cat__Name_Maruti Celerio VXI Optional AMT
+cat__Name_Maruti Celerio ZDi
+cat__Name_Maruti Celerio ZXI
+cat__Name_Maruti Celerio ZXI AMT
+cat__Name_Maruti Celerio ZXI AT
+cat__Name_Maruti Celerio ZXI Optional
+cat__Name_Maruti Celerio ZXI Optional AMT
+cat__Name_Maruti Ciaz 1.3 Alpha
+cat__Name_Maruti Ciaz 1.3 S
+cat__Name_Maruti Ciaz 1.4 AT Alpha
+cat__Name_Maruti Ciaz 1.4 Alpha
+cat__Name_Maruti Ciaz 1.4 Delta
+cat__Name_Maruti Ciaz 1.4 Zeta
+cat__Name_Maruti Ciaz AT ZXi
+cat__Name_Maruti Ciaz Alpha
+cat__Name_Maruti Ciaz RS ZDi Plus SHVS
+cat__Name_Maruti Ciaz RS ZXi Plus
+cat__Name_Maruti Ciaz VDI SHVS
+cat__Name_Maruti Ciaz VDi
+cat__Name_Maruti Ciaz VDi Plus
+cat__Name_Maruti Ciaz VDi Plus SHVS
+cat__Name_Maruti Ciaz VXi Plus
+cat__Name_Maruti Ciaz ZDi
+cat__Name_Maruti Ciaz ZDi Plus
+cat__Name_Maruti Ciaz ZDi Plus SHVS
+cat__Name_Maruti Ciaz ZDi SHVS
+cat__Name_Maruti Ciaz ZXi
+cat__Name_Maruti Ciaz ZXi Plus
+cat__Name_Maruti Ciaz Zeta
+cat__Name_Maruti Dzire AMT VDI
+cat__Name_Maruti Dzire AMT VXI
+cat__Name_Maruti Dzire AMT ZDI Plus
+cat__Name_Maruti Dzire AMT ZXI Plus
+cat__Name_Maruti Dzire LDI
+cat__Name_Maruti Dzire New
+cat__Name_Maruti Dzire VDI
+cat__Name_Maruti Dzire VXI
+cat__Name_Maruti Dzire ZDI
+cat__Name_Maruti Dzire ZDI Plus
+cat__Name_Maruti Eeco 7 Seater Standard
+cat__Name_Maruti Ertiga LXI
+cat__Name_Maruti Ertiga Paseo VDI
+cat__Name_Maruti Ertiga Paseo VXI
+cat__Name_Maruti Ertiga SHVS VDI
+cat__Name_Maruti Ertiga SHVS ZDI Plus
+cat__Name_Maruti Ertiga VDI
+cat__Name_Maruti Ertiga VXI
+cat__Name_Maruti Ertiga VXI AT Petrol
+cat__Name_Maruti Ertiga ZDI
+cat__Name_Maruti Ertiga ZXI
+cat__Name_Maruti Esteem Vxi - BSIII
+cat__Name_Maruti Grand Vitara 2.4 MT
+cat__Name_Maruti Grand Vitara AT
+cat__Name_Maruti Grand Vitara MT
+cat__Name_Maruti Ignis 1.2 Alpha
+cat__Name_Maruti Ignis 1.2 Delta
+cat__Name_Maruti Ignis 1.3 Zeta
+cat__Name_Maruti Omni 5 Seater BSIV
+cat__Name_Maruti Omni 8 Seater BSII
+cat__Name_Maruti Omni 8 Seater BSIV
+cat__Name_Maruti Omni E MPI STD BS IV
+cat__Name_Maruti Omni MPI STD BSIV
+cat__Name_Maruti Ritz AT
+cat__Name_Maruti Ritz LDi
+cat__Name_Maruti Ritz LXI
+cat__Name_Maruti Ritz LXi
+cat__Name_Maruti Ritz VDI (ABS) BS IV
+cat__Name_Maruti Ritz VDi
+cat__Name_Maruti Ritz VXI
+cat__Name_Maruti Ritz VXI ABS
+cat__Name_Maruti Ritz VXi
+cat__Name_Maruti Ritz ZDi
+cat__Name_Maruti Ritz ZXI
+cat__Name_Maruti Ritz ZXi
+cat__Name_Maruti S Cross DDiS 200 Alpha
+cat__Name_Maruti S Cross DDiS 200 Delta
+cat__Name_Maruti S Cross DDiS 200 Sigma Option
+cat__Name_Maruti S Cross DDiS 320 Alpha
+cat__Name_Maruti SX4 S Cross DDiS 200 Zeta
+cat__Name_Maruti SX4 S Cross DDiS 320 Zeta
+cat__Name_Maruti SX4 VDI
+cat__Name_Maruti SX4 Vxi BSIV
+cat__Name_Maruti SX4 ZDI
+cat__Name_Maruti SX4 ZDI Leather
+cat__Name_Maruti SX4 ZXI AT Leather
+cat__Name_Maruti SX4 ZXI MT BSIV
+cat__Name_Maruti SX4 Zxi BSIII
+cat__Name_Maruti SX4 Zxi with Leather BSIII
+cat__Name_Maruti Swift 1.3 LXI
+cat__Name_Maruti Swift 1.3 VXI ABS
+cat__Name_Maruti Swift 1.3 VXi
+cat__Name_Maruti Swift 1.3 ZXI
+cat__Name_Maruti Swift AMT DDiS VDI
+cat__Name_Maruti Swift DDiS VDI
+cat__Name_Maruti Swift DDiS ZDI Plus
+cat__Name_Maruti Swift Dzire 1.2 Vxi BSIV
+cat__Name_Maruti Swift Dzire AMT ZDI
+cat__Name_Maruti Swift Dzire LDI
+cat__Name_Maruti Swift Dzire LDi
+cat__Name_Maruti Swift Dzire LXI
+cat__Name_Maruti Swift Dzire Tour LDI
+cat__Name_Maruti Swift Dzire VDI
+cat__Name_Maruti Swift Dzire VDI Optional
+cat__Name_Maruti Swift Dzire VDi
+cat__Name_Maruti Swift Dzire VXI
+cat__Name_Maruti Swift Dzire VXI Optional
+cat__Name_Maruti Swift Dzire VXi
+cat__Name_Maruti Swift Dzire VXi AT
+cat__Name_Maruti Swift Dzire Vdi BSIV
+cat__Name_Maruti Swift Dzire ZDI
+cat__Name_Maruti Swift Dzire ZDi
+cat__Name_Maruti Swift Dzire ZXI
+cat__Name_Maruti Swift Dzire ZXi
+cat__Name_Maruti Swift LDI
+cat__Name_Maruti Swift LDI Optional
+cat__Name_Maruti Swift LDI SP Limited Edition
+cat__Name_Maruti Swift LXI
+cat__Name_Maruti Swift LXI Option
+cat__Name_Maruti Swift LXi BSIV
+cat__Name_Maruti Swift Ldi BSIII
+cat__Name_Maruti Swift Ldi BSIV
+cat__Name_Maruti Swift Lxi BSIII
+cat__Name_Maruti Swift RS VDI
+cat__Name_Maruti Swift VDI
+cat__Name_Maruti Swift VDI BSIV
+cat__Name_Maruti Swift VDI Optional
+cat__Name_Maruti Swift VDi BSIII W/ ABS
+cat__Name_Maruti Swift VVT VXI
+cat__Name_Maruti Swift VXI
+cat__Name_Maruti Swift VXI BSIII
+cat__Name_Maruti Swift VXI BSIII W/ ABS
+cat__Name_Maruti Swift VXI BSIV
+cat__Name_Maruti Swift VXI Optional
+cat__Name_Maruti Swift VXi BSIV
+cat__Name_Maruti Swift Vdi BSIII
+cat__Name_Maruti Swift ZDI
+cat__Name_Maruti Swift ZDi
+cat__Name_Maruti Swift ZXI
+cat__Name_Maruti Swift ZXI ABS
+cat__Name_Maruti Swift ZXI Plus
+cat__Name_Maruti Versa DX2 BS II
+cat__Name_Maruti Vitara Brezza LDi
+cat__Name_Maruti Vitara Brezza LDi Option
+cat__Name_Maruti Vitara Brezza VDi
+cat__Name_Maruti Vitara Brezza VDi Option
+cat__Name_Maruti Vitara Brezza ZDi
+cat__Name_Maruti Vitara Brezza ZDi Plus
+cat__Name_Maruti Vitara Brezza ZDi Plus AMT Dual Tone
+cat__Name_Maruti Vitara Brezza ZDi Plus Dual Tone
+cat__Name_Maruti Wagon R AMT VXI
+cat__Name_Maruti Wagon R AMT VXI Option
+cat__Name_Maruti Wagon R LX
+cat__Name_Maruti Wagon R LX BS IV
+cat__Name_Maruti Wagon R LX BSII
+cat__Name_Maruti Wagon R LX BSIII
+cat__Name_Maruti Wagon R LXI
+cat__Name_Maruti Wagon R LXI BS IV
+cat__Name_Maruti Wagon R LXI BSII
+cat__Name_Maruti Wagon R LXI BSIII
+cat__Name_Maruti Wagon R LXI Minor
+cat__Name_Maruti Wagon R LXI Optional
+cat__Name_Maruti Wagon R Stingray LXI
+cat__Name_Maruti Wagon R Stingray VXI
+cat__Name_Maruti Wagon R VXI
+cat__Name_Maruti Wagon R VXI 1.2
+cat__Name_Maruti Wagon R VXI AMT
+cat__Name_Maruti Wagon R VXI AMT1.2
+cat__Name_Maruti Wagon R VXI BS IV
+cat__Name_Maruti Wagon R VXI BS IV with ABS
+cat__Name_Maruti Wagon R VXI BSIII
+cat__Name_Maruti Wagon R VXI Minor ABS
+cat__Name_Maruti Wagon R VXI Plus
+cat__Name_Maruti Wagon R VXi BSII
+cat__Name_Maruti Wagon R Vx
+cat__Name_Maruti Wagon R ZXI AMT 1.2
+cat__Name_Maruti Zen Estilo 1.1 LX BSIII
+cat__Name_Maruti Zen Estilo 1.1 LXI BSIII
+cat__Name_Maruti Zen Estilo 1.1 VXI BSIII
+cat__Name_Maruti Zen Estilo LXI BS IV
+cat__Name_Maruti Zen Estilo LXI BSIII
+cat__Name_Maruti Zen Estilo VXI BSIII
+cat__Name_Maruti Zen LX
+cat__Name_Maruti Zen LXI
+cat__Name_Maruti Zen LXi - BS III
+cat__Name_Maruti Zen LXi BSII
+cat__Name_Maruti Zen VX
+cat__Name_Maruti Zen VXI
+cat__Name_Maruti Zen VXI BSII
+cat__Name_Mercedes-Benz A Class A180 CDI
+cat__Name_Mercedes-Benz A Class A180 Sport
+cat__Name_Mercedes-Benz B Class B180
+cat__Name_Mercedes-Benz B Class B200 CDI
+cat__Name_Mercedes-Benz C-Class Progressive C 220d
+cat__Name_Mercedes-Benz CLA 200 CDI Sport
+cat__Name_Mercedes-Benz CLA 200 CDI Style
+cat__Name_Mercedes-Benz CLA 200 CGI Sport
+cat__Name_Mercedes-Benz CLA 200 D Sport Edition
+cat__Name_Mercedes-Benz E-Class 200 Kompressor Elegance
+cat__Name_Mercedes-Benz E-Class 2009-2013 E 200 CGI Avantgarde
+cat__Name_Mercedes-Benz E-Class 2009-2013 E 200 CGI Elegance
+cat__Name_Mercedes-Benz E-Class 2009-2013 E 220 CDI Avantgarde
+cat__Name_Mercedes-Benz E-Class 2009-2013 E 250 Elegance
+cat__Name_Mercedes-Benz E-Class 2009-2013 E200 CGI Blue Efficiency
+cat__Name_Mercedes-Benz E-Class 2009-2013 E250 CDI Avantgarde
+cat__Name_Mercedes-Benz E-Class 2009-2013 E250 CDI Blue Efficiency
+cat__Name_Mercedes-Benz E-Class 2009-2013 E250 CDI Classic
+cat__Name_Mercedes-Benz E-Class 2009-2013 E250 CDI Elegance
+cat__Name_Mercedes-Benz E-Class 2009-2013 E350 CDI Avantgarde
+cat__Name_Mercedes-Benz E-Class 2009-2013 E350 Petrol
+cat__Name_Mercedes-Benz E-Class 2015-2017 E 200 CGI
+cat__Name_Mercedes-Benz E-Class 2015-2017 E250 CDI Avantgarde
+cat__Name_Mercedes-Benz E-Class 2015-2017 E250 Edition E
+cat__Name_Mercedes-Benz E-Class 2015-2017 E350 CDI Avantgrade
+cat__Name_Mercedes-Benz E-Class 2015-2017 E350 Edition E
+cat__Name_Mercedes-Benz E-Class 230
+cat__Name_Mercedes-Benz E-Class 230 E AT
+cat__Name_Mercedes-Benz E-Class 280 CDI
+cat__Name_Mercedes-Benz E-Class 280 Elegance
+cat__Name_Mercedes-Benz E-Class E 200 CGI
+cat__Name_Mercedes-Benz E-Class E 220 d
+cat__Name_Mercedes-Benz E-Class E250 CDI Avantgrade
+cat__Name_Mercedes-Benz E-Class E250 CDI Launch Edition
+cat__Name_Mercedes-Benz E-Class E270 CDI
+cat__Name_Mercedes-Benz E-Class E350 CDI
+cat__Name_Mercedes-Benz E-Class Facelift
+cat__Name_Mercedes-Benz GL-Class 2007 2012 350 CDI Luxury
+cat__Name_Mercedes-Benz GL-Class 350 CDI Blue Efficiency
+cat__Name_Mercedes-Benz GLA Class 200 CDI
+cat__Name_Mercedes-Benz GLA Class 200 CDI SPORT
+cat__Name_Mercedes-Benz GLA Class 200 Sport Edition
+cat__Name_Mercedes-Benz GLA Class 200 d Sport
+cat__Name_Mercedes-Benz GLC 220
+cat__Name_Mercedes-Benz GLC 220d 4MATIC Sport
+cat__Name_Mercedes-Benz GLC 220d 4MATIC Style
+cat__Name_Mercedes-Benz GLC 220d Celebration Edition
+cat__Name_Mercedes-Benz GLC 43 AMG Coupe
+cat__Name_Mercedes-Benz GLE 250d
+cat__Name_Mercedes-Benz GLE 350d
+cat__Name_Mercedes-Benz GLS 350d 4MATIC
+cat__Name_Mercedes-Benz GLS 350d Grand Edition
+cat__Name_Mercedes-Benz M-Class ML 250 CDI
+cat__Name_Mercedes-Benz M-Class ML 320 CDI
+cat__Name_Mercedes-Benz M-Class ML 350 4Matic
+cat__Name_Mercedes-Benz M-Class ML 350 CDI
+cat__Name_Mercedes-Benz M-Class ML 350 CDI Corporate
+cat__Name_Mercedes-Benz New C-Class 200 CDI Classic
+cat__Name_Mercedes-Benz New C-Class 200 CDI Elegance
+cat__Name_Mercedes-Benz New C-Class 200 K AT
+cat__Name_Mercedes-Benz New C-Class 200 Kompressor
+cat__Name_Mercedes-Benz New C-Class 220
+cat__Name_Mercedes-Benz New C-Class 220 CDI AT
+cat__Name_Mercedes-Benz New C-Class 220 CDI MT
+cat__Name_Mercedes-Benz New C-Class 230 Avantgarde
+cat__Name_Mercedes-Benz New C-Class 250 CDI Classic
+cat__Name_Mercedes-Benz New C-Class C 200 AVANTGARDE
+cat__Name_Mercedes-Benz New C-Class C 200 Avantgarde Edition C
+cat__Name_Mercedes-Benz New C-Class C 200 CGI
+cat__Name_Mercedes-Benz New C-Class C 200 CGI Avantgarde
+cat__Name_Mercedes-Benz New C-Class C 200 CGI Elegance
+cat__Name_Mercedes-Benz New C-Class C 200 Kompressor Elegance AT
+cat__Name_Mercedes-Benz New C-Class C 200 Kompressor Elegance MT
+cat__Name_Mercedes-Benz New C-Class C 220 CDI Avantgarde
+cat__Name_Mercedes-Benz New C-Class C 220 CDI BE Avantgare
+cat__Name_Mercedes-Benz New C-Class C 220 CDI CLASSIC
+cat__Name_Mercedes-Benz New C-Class C 220 CDI Elegance AT
+cat__Name_Mercedes-Benz New C-Class C 220 CDI Style
+cat__Name_Mercedes-Benz New C-Class C 220CDIBE Avantgarde Command
+cat__Name_Mercedes-Benz New C-Class C 220d Avantgarde Edition C
+cat__Name_Mercedes-Benz New C-Class C 250 CDI Avantgarde
+cat__Name_Mercedes-Benz New C-Class C 250 CDI Elegance
+cat__Name_Mercedes-Benz New C-Class C220 CDI Executive Edition
+cat__Name_Mercedes-Benz New C-Class C250 Avantgarde
+cat__Name_Mercedes-Benz New C-Class Progressive C 200
+cat__Name_Mercedes-Benz R-Class R350 4Matic Long
+cat__Name_Mercedes-Benz R-Class R350 CDI 4MATIC
+cat__Name_Mercedes-Benz S Class 2005 2013 320 CDI
+cat__Name_Mercedes-Benz S Class 2005 2013 S 300 L
+cat__Name_Mercedes-Benz S Class 2005 2013 S 350 CDI
+cat__Name_Mercedes-Benz S Class 2005 2013 S 350 L
+cat__Name_Mercedes-Benz S-Class 280 AT
+cat__Name_Mercedes-Benz S-Class 320 L
+cat__Name_Mercedes-Benz SL-Class SL 500
+cat__Name_Mercedes-Benz SLC 43 AMG
+cat__Name_Mercedes-Benz SLK-Class 55 AMG
+cat__Name_Mercedes-Benz SLK-Class SLK 350
+cat__Name_Mini Cooper 3 DOOR D
+cat__Name_Mini Cooper 5 DOOR D
+cat__Name_Mini Cooper Convertible 1.6
+cat__Name_Mini Cooper Convertible S
+cat__Name_Mini Cooper Countryman D
+cat__Name_Mini Cooper Countryman D High
+cat__Name_Mini Cooper S
+cat__Name_Mini Cooper S Carbon Edition
+cat__Name_Mitsubishi Cedia Sports
+cat__Name_Mitsubishi Lancer GLXD
+cat__Name_Mitsubishi Montero 3.2 GLS
+cat__Name_Mitsubishi Outlander 2.4
+cat__Name_Mitsubishi Pajero 2.8 GLX CRZ
+cat__Name_Mitsubishi Pajero 2.8 GLX Sports
+cat__Name_Mitsubishi Pajero 2.8 SFX
+cat__Name_Mitsubishi Pajero 2.8 SFX 7Str
+cat__Name_Mitsubishi Pajero 2.8 SFX BSIII Dual Tone
+cat__Name_Mitsubishi Pajero 4X4 LHD
+cat__Name_Mitsubishi Pajero Sport 4X2 AT DualTone BlackTop
+cat__Name_Mitsubishi Pajero Sport 4X4
+cat__Name_Mitsubishi Pajero Sport 4X4 AT
+cat__Name_Mitsubishi Pajero Sport Anniversary Edition
+cat__Name_Nissan Micra Active XL Petrol
+cat__Name_Nissan Micra Active XV
+cat__Name_Nissan Micra Active XV S
+cat__Name_Nissan Micra Diesel XL
+cat__Name_Nissan Micra Diesel XV
+cat__Name_Nissan Micra Diesel XV Premium
+cat__Name_Nissan Micra XL
+cat__Name_Nissan Micra XL Primo
+cat__Name_Nissan Micra XV
+cat__Name_Nissan Micra XV CVT
+cat__Name_Nissan Micra XV Primo
+cat__Name_Nissan Sunny 2011-2014 Diesel XL
+cat__Name_Nissan Sunny 2011-2014 Diesel XV
+cat__Name_Nissan Sunny 2011-2014 XL
+cat__Name_Nissan Sunny 2011-2014 XL AT Special Edition
+cat__Name_Nissan Sunny 2011-2014 XV
+cat__Name_Nissan Sunny 2011-2014 XV Special Edition
+cat__Name_Nissan Sunny Diesel XV
+cat__Name_Nissan Sunny XE P
+cat__Name_Nissan Sunny XL
+cat__Name_Nissan Sunny XL CVT
+cat__Name_Nissan Sunny XV CVT
+cat__Name_Nissan Teana XV
+cat__Name_Nissan Terrano XL
+cat__Name_Nissan Terrano XL 110 PS
+cat__Name_Nissan Terrano XL 85 PS
+cat__Name_Nissan Terrano XL D Option
+cat__Name_Nissan Terrano XL Plus 85 PS
+cat__Name_Nissan Terrano XV 110 PS
+cat__Name_Nissan Terrano XV 110 PS Limited Edition
+cat__Name_Nissan Terrano XV D Pre
+cat__Name_Nissan Terrano XV Premium 110 PS
+cat__Name_Nissan Terrano XV Premium 110 PS Anniversary Edition
+cat__Name_Nissan X-Trail SLX AT
+cat__Name_Nissan X-Trail SLX MT
+cat__Name_Porsche Boxster S tiptronic
+cat__Name_Porsche Cayenne 2009-2014 Turbo
+cat__Name_Porsche Cayenne Base
+cat__Name_Porsche Cayenne Diesel
+cat__Name_Porsche Cayenne S Diesel
+cat__Name_Porsche Cayenne Turbo S
+cat__Name_Porsche Panamera 2010 2013 4S
+cat__Name_Porsche Panamera 2010 2013 Diesel
+cat__Name_Porsche Panamera Diesel
+cat__Name_Renault Captur 1.5 Diesel Platine Mono
+cat__Name_Renault Captur 1.5 Diesel RXL
+cat__Name_Renault Duster 110PS Diesel RXZ Option
+cat__Name_Renault Duster 110PS Diesel RXZ Optional with Nav
+cat__Name_Renault Duster 110PS Diesel RxL
+cat__Name_Renault Duster 110PS Diesel RxL AMT
+cat__Name_Renault Duster 110PS Diesel RxZ
+cat__Name_Renault Duster 110PS Diesel RxZ AMT
+cat__Name_Renault Duster 110PS Diesel RxZ AWD
+cat__Name_Renault Duster 110PS Diesel RxZ Pack
+cat__Name_Renault Duster 110PS Diesel RxZ Plus
+cat__Name_Renault Duster 85PS Diesel RxE
+cat__Name_Renault Duster 85PS Diesel RxL
+cat__Name_Renault Duster 85PS Diesel RxL Explore
+cat__Name_Renault Duster 85PS Diesel RxL Option
+cat__Name_Renault Duster 85PS Diesel RxL Optional
+cat__Name_Renault Duster 85PS Diesel RxL Optional with Nav
+cat__Name_Renault Duster 85PS Diesel RxL Plus
+cat__Name_Renault Duster Adventure Edition
+cat__Name_Renault Duster Petrol RxL
+cat__Name_Renault Duster RXZ AWD
+cat__Name_Renault Fluence 1.5
+cat__Name_Renault Fluence 2.0
+cat__Name_Renault Fluence Diesel E4
+cat__Name_Renault KWID 1.0 RXL
+cat__Name_Renault KWID 1.0 RXT Optional
+cat__Name_Renault KWID 1.0 RXT Optional AMT
+cat__Name_Renault KWID AMT RXL
+cat__Name_Renault KWID Climber 1.0 AMT
+cat__Name_Renault KWID Climber 1.0 MT
+cat__Name_Renault KWID RXL
+cat__Name_Renault KWID RXT
+cat__Name_Renault KWID RXT Optional
+cat__Name_Renault Koleos 2.0 Diesel
+cat__Name_Renault Pulse Petrol RxZ
+cat__Name_Renault Pulse RxL
+cat__Name_Renault Scala Diesel RxL
+cat__Name_Renault Scala RxL
+cat__Name_Renault Scala RxL AT
+cat__Name_Skoda Fabia 1.2 MPI Ambiente Petrol
+cat__Name_Skoda Fabia 1.2 MPI Ambition Plus
+cat__Name_Skoda Fabia 1.2 MPI Classic
+cat__Name_Skoda Fabia 1.2 TDI Ambition
+cat__Name_Skoda Fabia 1.2L Diesel Classic
+cat__Name_Skoda Fabia 1.4 MPI Ambiente
+cat__Name_Skoda Fabia 1.6 MPI Elegance
+cat__Name_Skoda Laura 1.8 TSI Ambiente
+cat__Name_Skoda Laura 1.9 TDI AT Ambiente
+cat__Name_Skoda Laura 1.9 TDI AT Elegance
+cat__Name_Skoda Laura 1.9 TDI MT Ambiente
+cat__Name_Skoda Laura Ambiente
+cat__Name_Skoda Laura Ambiente 2.0 TDI CR AT
+cat__Name_Skoda Laura Ambiente 2.0 TDI CR MT
+cat__Name_Skoda Laura Ambition 2.0 TDI CR AT
+cat__Name_Skoda Laura Ambition 2.0 TDI CR MT
+cat__Name_Skoda Laura Elegance 2.0 TDI CR AT
+cat__Name_Skoda Laura L n K 1.9 PD AT
+cat__Name_Skoda Octavia 1.9 TDI
+cat__Name_Skoda Octavia 2.0 TDI AT Style Plus
+cat__Name_Skoda Octavia Ambiente 1.9 TDI
+cat__Name_Skoda Octavia Ambiente 1.9 TDI MT
+cat__Name_Skoda Octavia Ambition 1.4 TSI MT
+cat__Name_Skoda Octavia Ambition 1.8 TSI AT
+cat__Name_Skoda Octavia Ambition 2.0 TDI AT
+cat__Name_Skoda Octavia Ambition Plus 2.0 TDI AT
+cat__Name_Skoda Octavia Classic 1.9 TDI MT
+cat__Name_Skoda Octavia Elegance 1.8 TSI AT
+cat__Name_Skoda Octavia Elegance 2.0 TDI AT
+cat__Name_Skoda Octavia L and K 1.9 TDI MT
+cat__Name_Skoda Octavia RS
+cat__Name_Skoda Octavia Rider 1.9 TDI MT
+cat__Name_Skoda Octavia Rider Classic 1.9 TDI
+cat__Name_Skoda Rapid 1.5 TDI AT Ambition
+cat__Name_Skoda Rapid 1.5 TDI AT Elegance
+cat__Name_Skoda Rapid 1.5 TDI AT Elegance Plus
+cat__Name_Skoda Rapid 1.5 TDI AT Elegance Plus Black Package
+cat__Name_Skoda Rapid 1.5 TDI Ambition
+cat__Name_Skoda Rapid 1.5 TDI Ambition Plus
+cat__Name_Skoda Rapid 1.5 TDI Elegance
+cat__Name_Skoda Rapid 1.6 MPI AT Ambition
+cat__Name_Skoda Rapid 1.6 MPI AT Ambition Plus Alloy
+cat__Name_Skoda Rapid 1.6 MPI AT Elegance
+cat__Name_Skoda Rapid 1.6 MPI AT Elegance Plus
+cat__Name_Skoda Rapid 1.6 MPI AT Style
+cat__Name_Skoda Rapid 1.6 MPI AT Style Plus
+cat__Name_Skoda Rapid 1.6 MPI Ambition
+cat__Name_Skoda Rapid 1.6 MPI Ambition Plus
+cat__Name_Skoda Rapid 1.6 MPI Ambition With Alloy Wheel
+cat__Name_Skoda Rapid 1.6 MPI Elegance
+cat__Name_Skoda Rapid 1.6 MPI Elegance Black Package
+cat__Name_Skoda Rapid 1.6 TDI Active
+cat__Name_Skoda Rapid 1.6 TDI Ambition
+cat__Name_Skoda Rapid 1.6 TDI Elegance
+cat__Name_Skoda Rapid Ultima 1.6 TDI Elegance
+cat__Name_Skoda Superb 1.8 TFSI MT
+cat__Name_Skoda Superb 1.8 TSI
+cat__Name_Skoda Superb 1.8 TSI MT
+cat__Name_Skoda Superb 2.8 V6 AT
+cat__Name_Skoda Superb 2009-2014 Elegance 2.0 TDI MT
+cat__Name_Skoda Superb 3.6 V6 FSI
+cat__Name_Skoda Superb Elegance 1.8 TSI AT
+cat__Name_Skoda Superb Elegance 1.8 TSI MT
+cat__Name_Skoda Superb Elegance 2.0 TDI CR AT
+cat__Name_Skoda Superb L&K 1.8 TSI AT
+cat__Name_Skoda Superb L&K 2.0 TDI AT
+cat__Name_Skoda Superb Style 1.8 TSI AT
+cat__Name_Skoda Superb Style 2.0 TDI AT
+cat__Name_Skoda Yeti Ambition 4WD
+cat__Name_Skoda Yeti Ambition 4X2
+cat__Name_Skoda Yeti Elegance
+cat__Name_Skoda Yeti Elegance 4X2
+cat__Name_Tata Bolt Quadrajet XE
+cat__Name_Tata Bolt Revotron XT
+cat__Name_Tata Hexa XT
+cat__Name_Tata Hexa XTA
+cat__Name_Tata Indica GLS BS IV
+cat__Name_Tata Indica LEI
+cat__Name_Tata Indica V2 2001-2011 eLS
+cat__Name_Tata Indica V2 DL BSIII
+cat__Name_Tata Indica V2 DLE BSIII
+cat__Name_Tata Indica V2 DLG TC
+cat__Name_Tata Indica V2 DLS
+cat__Name_Tata Indica V2 DLS BSIII
+cat__Name_Tata Indica V2 DLX
+cat__Name_Tata Indica V2 eLS
+cat__Name_Tata Indica V2 eLX
+cat__Name_Tata Indica Vista Aqua 1.3 Quadrajet
+cat__Name_Tata Indica Vista Aura 1.3 Quadrajet
+cat__Name_Tata Indica Vista Quadrajet 90 ZX Plus
+cat__Name_Tata Indica Vista Quadrajet LS
+cat__Name_Tata Indica Vista Quadrajet VX
+cat__Name_Tata Indica Vista TDI LX
+cat__Name_Tata Indigo CS LX (TDI) BS III
+cat__Name_Tata Indigo CS eGLX BS IV
+cat__Name_Tata Indigo CS eVX
+cat__Name_Tata Indigo LS
+cat__Name_Tata Indigo LS Dicor
+cat__Name_Tata Indigo LX
+cat__Name_Tata Indigo XL Classic Dicor
+cat__Name_Tata Indigo XL Grand Petrol
+cat__Name_Tata Indigo eCS GLE BSIII
+cat__Name_Tata Indigo eCS GLX
+cat__Name_Tata Indigo eCS LS (TDI) BS-III
+cat__Name_Tata Indigo eCS LX BSIV
+cat__Name_Tata Indigo eCS eLS BS IV
+cat__Name_Tata Indigo eCS eLX BS IV
+cat__Name_Tata Manza Aqua Quadrajet BS IV
+cat__Name_Tata Manza Aqua Safire
+cat__Name_Tata Manza Aura Plus Quadrajet BS IV
+cat__Name_Tata Manza Aura Quadrajet
+cat__Name_Tata Manza Aura Quadrajet BS IV
+cat__Name_Tata Manza Aura Safire
+cat__Name_Tata Manza Aura Safire BS IV
+cat__Name_Tata Manza Club Class Quadrajet90 LS
+cat__Name_Tata Manza Club Class Quadrajet90 LX
+cat__Name_Tata Manza ELAN Quadrajet BS IV
+cat__Name_Tata Nano Cx
+cat__Name_Tata Nano LX SE
+cat__Name_Tata Nano Lx
+cat__Name_Tata Nano Lx BSIV
+cat__Name_Tata Nano STD SE
+cat__Name_Tata Nano Twist XT
+cat__Name_Tata Nano XTA
+cat__Name_Tata New Safari 4X4 EX
+cat__Name_Tata New Safari DICOR 2.2 EX 4x2
+cat__Name_Tata New Safari DICOR 2.2 EX 4x4
+cat__Name_Tata New Safari DICOR 2.2 EX 4x4 BS IV
+cat__Name_Tata New Safari DICOR 2.2 VX 4x2
+cat__Name_Tata New Safari Dicor EX 4X2
+cat__Name_Tata Nexon 1.2 Revotron XZ Plus
+cat__Name_Tata Nexon 1.5 Revotorq XZ Plus Dual Tone
+cat__Name_Tata Safari DICOR 2.2 LX 4x2
+cat__Name_Tata Safari Storme 2012-2015 EX
+cat__Name_Tata Safari Storme 2012-2015 VX
+cat__Name_Tata Safari Storme Explorer Edition
+cat__Name_Tata Safari Storme VX
+cat__Name_Tata Sumo DX
+cat__Name_Tata Sumo Delux
+cat__Name_Tata Sumo EX
+cat__Name_Tata Tiago 1.2 Revotron XM Option
+cat__Name_Tata Tiago 1.2 Revotron XT
+cat__Name_Tata Tiago 1.2 Revotron XT Option
+cat__Name_Tata Tiago 1.2 Revotron XZ
+cat__Name_Tata Tiago 1.2 Revotron XZ WO Alloy
+cat__Name_Tata Tiago AMT 1.2 Revotron XZA
+cat__Name_Tata Tiago Wizz 1.05 Revotorq
+cat__Name_Tata Tigor 1.05 Revotorq XT
+cat__Name_Tata Tigor 1.05 Revotorq XZ Option
+cat__Name_Tata Tigor 1.2 Revotron XTA
+cat__Name_Tata Tigor XE Diesel
+cat__Name_Tata Venture EX
+cat__Name_Tata Xenon XT EX 4X2
+cat__Name_Tata Xenon XT EX 4X4
+cat__Name_Tata Zest Quadrajet 1.3
+cat__Name_Tata Zest Quadrajet 1.3 75PS XE
+cat__Name_Tata Zest Quadrajet 1.3 75PS XM
+cat__Name_Tata Zest Quadrajet 1.3 XT
+cat__Name_Tata Zest Revotron 1.2 XT
+cat__Name_Tata Zest Revotron 1.2T XE
+cat__Name_Tata Zest Revotron 1.2T XM
+cat__Name_Tata Zest Revotron 1.2T XMS
+cat__Name_Toyota Camry 2.5 G
+cat__Name_Toyota Camry 2.5 Hybrid
+cat__Name_Toyota Camry A/T
+cat__Name_Toyota Camry Hybrid
+cat__Name_Toyota Camry Hybrid 2.5
+cat__Name_Toyota Corolla 1.8 J
+cat__Name_Toyota Corolla Altis 1.4 DG
+cat__Name_Toyota Corolla Altis 1.8 G
+cat__Name_Toyota Corolla Altis 1.8 G CVT
+cat__Name_Toyota Corolla Altis 1.8 GL
+cat__Name_Toyota Corolla Altis 1.8 Limited Edition
+cat__Name_Toyota Corolla Altis 1.8 VL CVT
+cat__Name_Toyota Corolla Altis 2008-2013 1.8 VL AT
+cat__Name_Toyota Corolla Altis Aero D 4D J
+cat__Name_Toyota Corolla Altis D-4D GL
+cat__Name_Toyota Corolla Altis D-4D J
+cat__Name_Toyota Corolla Altis Diesel D4DG
+cat__Name_Toyota Corolla Altis Diesel D4DJ
+cat__Name_Toyota Corolla Altis G
+cat__Name_Toyota Corolla Altis G AT
+cat__Name_Toyota Corolla Altis G HV AT
+cat__Name_Toyota Corolla Altis G MT
+cat__Name_Toyota Corolla Altis GL MT
+cat__Name_Toyota Corolla Altis JS MT
+cat__Name_Toyota Corolla Altis VL
+cat__Name_Toyota Corolla Altis VL AT
+cat__Name_Toyota Corolla DX
+cat__Name_Toyota Corolla Executive (HE)
+cat__Name_Toyota Corolla H2
+cat__Name_Toyota Corolla H4
+cat__Name_Toyota Corolla H5
+cat__Name_Toyota Etios Cross 1.4 GD
+cat__Name_Toyota Etios Cross 1.4L GD
+cat__Name_Toyota Etios Cross 1.4L VD
+cat__Name_Toyota Etios G
+cat__Name_Toyota Etios G SP
+cat__Name_Toyota Etios G Safety
+cat__Name_Toyota Etios GD
+cat__Name_Toyota Etios GD SP
+cat__Name_Toyota Etios Liva 1.2 G
+cat__Name_Toyota Etios Liva 1.4 GD
+cat__Name_Toyota Etios Liva Diesel
+cat__Name_Toyota Etios Liva G
+cat__Name_Toyota Etios Liva GD
+cat__Name_Toyota Etios Liva GD SP
+cat__Name_Toyota Etios Liva V
+cat__Name_Toyota Etios V
+cat__Name_Toyota Etios VD
+cat__Name_Toyota Etios VD SP
+cat__Name_Toyota Etios VX
+cat__Name_Toyota Etios VXD
+cat__Name_Toyota Fortuner 2.8 2WD AT
+cat__Name_Toyota Fortuner 2.8 2WD MT
+cat__Name_Toyota Fortuner 2.8 4WD MT
+cat__Name_Toyota Fortuner 3.0 Diesel
+cat__Name_Toyota Fortuner 4x2 4 Speed AT
+cat__Name_Toyota Fortuner 4x2 AT
+cat__Name_Toyota Fortuner 4x2 MT TRD Sportivo
+cat__Name_Toyota Fortuner 4x2 Manual
+cat__Name_Toyota Fortuner 4x4 AT
+cat__Name_Toyota Fortuner 4x4 MT
+cat__Name_Toyota Fortuner 4x4 MT TRD Sportivo
+cat__Name_Toyota Fortuner TRD Sportivo 2.8 2WD AT
+cat__Name_Toyota Innova 2.0 E
+cat__Name_Toyota Innova 2.0 G1
+cat__Name_Toyota Innova 2.0 GX 8 STR
+cat__Name_Toyota Innova 2.5 EV Diesel MS 8 Str BSIII
+cat__Name_Toyota Innova 2.5 G (Diesel) 7 Seater
+cat__Name_Toyota Innova 2.5 G (Diesel) 7 Seater BS IV
+cat__Name_Toyota Innova 2.5 G (Diesel) 8 Seater
+cat__Name_Toyota Innova 2.5 G (Diesel) 8 Seater BS IV
+cat__Name_Toyota Innova 2.5 G3
+cat__Name_Toyota Innova 2.5 G4 Diesel 7-seater
+cat__Name_Toyota Innova 2.5 G4 Diesel 8-seater
+cat__Name_Toyota Innova 2.5 GX (Diesel) 7 Seater
+cat__Name_Toyota Innova 2.5 GX (Diesel) 7 Seater BS IV
+cat__Name_Toyota Innova 2.5 GX (Diesel) 8 Seater
+cat__Name_Toyota Innova 2.5 GX 7 STR
+cat__Name_Toyota Innova 2.5 V Diesel 7-seater
+cat__Name_Toyota Innova 2.5 V Diesel 8-seater
+cat__Name_Toyota Innova 2.5 VX (Diesel) 7 Seater
+cat__Name_Toyota Innova 2.5 VX (Diesel) 7 Seater BS IV
+cat__Name_Toyota Innova 2.5 VX (Diesel) 8 Seater
+cat__Name_Toyota Innova 2.5 VX (Diesel) 8 Seater BS IV
+cat__Name_Toyota Innova 2.5 VX 7 STR BSIV
+cat__Name_Toyota Innova 2.5 Z Diesel 7 Seater
+cat__Name_Toyota Innova 2.5 ZX Diesel 7 Seater
+cat__Name_Toyota Innova 2.5 ZX Diesel 7 Seater BSIII
+cat__Name_Toyota Innova Crysta 2.4 G MT
+cat__Name_Toyota Innova Crysta 2.4 G MT 8S
+cat__Name_Toyota Innova Crysta 2.4 GX MT
+cat__Name_Toyota Innova Crysta 2.4 GX MT 8S
+cat__Name_Toyota Innova Crysta 2.4 VX MT
+cat__Name_Toyota Innova Crysta 2.4 VX MT 8S
+cat__Name_Toyota Innova Crysta 2.4 ZX MT
+cat__Name_Toyota Innova Crysta 2.7 GX MT
+cat__Name_Toyota Innova Crysta 2.8 GX AT
+cat__Name_Toyota Innova Crysta 2.8 GX AT 8S
+cat__Name_Toyota Innova Crysta 2.8 ZX AT
+cat__Name_Toyota Platinum Etios 1.4 GXD
+cat__Name_Toyota Prius 2009-2016 Z4
+cat__Name_Toyota Qualis FS B2
+cat__Name_Toyota Qualis FS B3
+cat__Name_Volkswagen Ameo 1.2 MPI Anniversary Edition
+cat__Name_Volkswagen Ameo 1.2 MPI Comfortline
+cat__Name_Volkswagen Ameo 1.2 MPI Highline
+cat__Name_Volkswagen Ameo 1.2 MPI Highline 16 Alloy
+cat__Name_Volkswagen Ameo 1.2 MPI Highline Plus 16
+cat__Name_Volkswagen Ameo 1.2 MPI Trendline
+cat__Name_Volkswagen Ameo 1.5 TDI Comfortline
+cat__Name_Volkswagen Ameo 1.5 TDI Comfortline AT
+cat__Name_Volkswagen Ameo 1.5 TDI Highline
+cat__Name_Volkswagen Ameo 1.5 TDI Highline AT
+cat__Name_Volkswagen CrossPolo 1.5 TDI
+cat__Name_Volkswagen Jetta 2007-2011 1.9 Highline TDI
+cat__Name_Volkswagen Jetta 2007-2011 1.9 TDI Trendline
+cat__Name_Volkswagen Jetta 2007-2011 2.0 TDI Comfortline
+cat__Name_Volkswagen Jetta 2007-2011 2.0 TDI Trendline
+cat__Name_Volkswagen Jetta 2012-2014 2.0L TDI Comfortline
+cat__Name_Volkswagen Jetta 2012-2014 2.0L TDI Highline AT
+cat__Name_Volkswagen Jetta 2012-2014 2.0L TDI Trendline
+cat__Name_Volkswagen Jetta 2013-2015 2.0L TDI Highline
+cat__Name_Volkswagen Jetta 2013-2015 2.0L TDI Highline AT
+cat__Name_Volkswagen Passat 1.8 TSI MT
+cat__Name_Volkswagen Passat 2.0 PD DSG
+cat__Name_Volkswagen Passat Diesel Highline 2.0 TDI
+cat__Name_Volkswagen Passat Highline DSG
+cat__Name_Volkswagen Polo 1.0 MPI Comfortline
+cat__Name_Volkswagen Polo 1.0 MPI Trendline
+cat__Name_Volkswagen Polo 1.2 MPI Comfortline
+cat__Name_Volkswagen Polo 1.2 MPI Highline
+cat__Name_Volkswagen Polo 1.2 MPI Highline Plus
+cat__Name_Volkswagen Polo 1.5 TDI Comfortline
+cat__Name_Volkswagen Polo 1.5 TDI Highline
+cat__Name_Volkswagen Polo 1.5 TDI Trendline
+cat__Name_Volkswagen Polo Diesel Comfortline 1.2L
+cat__Name_Volkswagen Polo Diesel Highline 1.2L
+cat__Name_Volkswagen Polo Diesel Trendline 1.2L
+cat__Name_Volkswagen Polo GT 1.5 TDI
+cat__Name_Volkswagen Polo GT TDI
+cat__Name_Volkswagen Polo GT TSI
+cat__Name_Volkswagen Polo GTI
+cat__Name_Volkswagen Polo IPL II 1.2 Petrol Highline
+cat__Name_Volkswagen Polo Petrol Comfortline 1.2L
+cat__Name_Volkswagen Polo Petrol Highline 1.2L
+cat__Name_Volkswagen Polo Petrol Highline 1.6L
+cat__Name_Volkswagen Polo Petrol Trendline 1.2L
+cat__Name_Volkswagen Tiguan 2.0 TDI Highline
+cat__Name_Volkswagen Vento 1.2 TSI Highline AT
+cat__Name_Volkswagen Vento 1.5 Highline Plus AT 16 Alloy
+cat__Name_Volkswagen Vento 1.5 TDI Comfortline
+cat__Name_Volkswagen Vento 1.5 TDI Comfortline AT
+cat__Name_Volkswagen Vento 1.5 TDI Highline
+cat__Name_Volkswagen Vento 1.5 TDI Highline AT
+cat__Name_Volkswagen Vento 1.6 Comfortline
+cat__Name_Volkswagen Vento 1.6 Highline
+cat__Name_Volkswagen Vento 2013-2015 1.6 Comfortline
+cat__Name_Volkswagen Vento Diesel Breeze
+cat__Name_Volkswagen Vento Diesel Comfortline
+cat__Name_Volkswagen Vento Diesel Highline
+cat__Name_Volkswagen Vento Diesel Trendline
+cat__Name_Volkswagen Vento IPL II Petrol Highline AT
+cat__Name_Volkswagen Vento Konekt Diesel Highline
+cat__Name_Volkswagen Vento Magnific 1.6 Comfortline
+cat__Name_Volkswagen Vento Petrol Comfortline
+cat__Name_Volkswagen Vento Petrol Highline
+cat__Name_Volkswagen Vento Petrol Highline AT
+cat__Name_Volkswagen Vento Petrol Trendline
+cat__Name_Volkswagen Vento Sport 1.2 TSI AT
+cat__Name_Volkswagen Vento TSI
+cat__Name_Volvo S60 D3
+cat__Name_Volvo S60 D4 KINETIC
+cat__Name_Volvo S60 D4 Momentum
+cat__Name_Volvo S60 D4 SUMMUM
+cat__Name_Volvo S60 D5 Summum
+cat__Name_Volvo S80 2006-2013 D5
+cat__Name_Volvo S80 D5
+cat__Name_Volvo V40 Cross Country D3
+cat__Name_Volvo V40 D3
+cat__Name_Volvo XC60 D4 Summum
+cat__Name_Volvo XC60 D5
+cat__Name_Volvo XC60 D5 Inscription
+cat__Name_Volvo XC90 2007-2015 D5 AT AWD
+cat__Name_Volvo XC90 2007-2015 D5 AWD
+cat__Location_Ahmedabad
+cat__Location_Bangalore
+cat__Location_Chennai
+cat__Location_Coimbatore
+cat__Location_Delhi
+cat__Location_Hyderabad
+cat__Location_Jaipur
+cat__Location_Kochi
+cat__Location_Kolkata
+cat__Location_Mumbai
+cat__Location_Pune
+cat__Fuel_Type_Diesel
+cat__Fuel_Type_Electric
+cat__Fuel_Type_Petrol
+cat__Transmission_Automatic
+cat__Transmission_Manual
+cat__Owner_Type_First
+cat__Owner_Type_Fourth & Above
+cat__Owner_Type_Second
+cat__Owner_Type_Third
+cat__Brand_Ambassador
+cat__Brand_Audi
+cat__Brand_BMW
+cat__Brand_Bentley
+cat__Brand_Chevrolet
+cat__Brand_Datsun
+cat__Brand_Fiat
+cat__Brand_Force
+cat__Brand_Ford
+cat__Brand_Honda
+cat__Brand_Hyundai
+cat__Brand_ISUZU
+cat__Brand_Isuzu
+cat__Brand_Jaguar
+cat__Brand_Jeep
+cat__Brand_Land
+cat__Brand_Mahindra
+cat__Brand_Maruti
+cat__Brand_Mercedes-Benz
+cat__Brand_Mini
+cat__Brand_Mitsubishi
+cat__Brand_Nissan
+cat__Brand_Porsche
+cat__Brand_Renault
+cat__Brand_Skoda
+cat__Brand_Tata
+cat__Brand_Toyota
+cat__Brand_Volkswagen
+cat__Brand_Volvo
